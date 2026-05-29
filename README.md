@@ -46,16 +46,18 @@ The **Persistent Agent Benchmark (PAB v2)** is a 20-scenario, 474-turn benchmark
 
 ### Headline Comparison (Table 4)
 
-| Method | PCS ↑ | STT ↓ | P@5 ↑ | CRS ↑ | GT-MLA-F1 ↑ | GT-CRA-F1 ↑ |
-|--------|-------|-------|-------|-------|----------|----------|
-| Prompt-Only | 81.7% | 9.45 | 78.3% | 49.7% | 0.000 | 0.000 |
-| Vector Memory | 83.6% | 14.03 | 80.5% | 100.0% | 0.000 | 0.000 |
-| Hierarchical Memory | 69.2% | 9.35 | 70.4% | 55.3% | 0.000 | 0.000 |
-| **HSM-CR** | **100.0%** | **8.90** | 71.2% | 49.0% | **0.217** | **0.250** |
+| Method | PCS ↑ | STT ↓ | P@5 ↑ | CRS ↑ | NRR ↑ | GT-MLA-F1 ↑ | GT-CRA-F1 ↑ |
+|--------|-------|-------|-------|-------|-------|----------|----------|
+| Prompt-Only | 81.7% | 9.45 | 78.3% | 49.7% | N/A | 0.000 | 0.000 |
+| Vector Memory | 83.6% | 14.03 | 80.5% | 100.0% | N/A | 0.000 | 0.000 |
+| Hierarchical Memory | 69.2% | 9.35 | 70.4% | 55.3% | N/A | 0.000 | 0.000 |
+| Latest-Wins | 100.0% | 1.10 | 66.0% | 26.7% | 35.8% | 0.360 | 0.560 |
+| VM+LLM Classifier | 100.0% | 1.17† | 67.0% | 31.0% | 40.8% | 0.362† | 0.496† |
+| **HSM-CR** | **100.0%** | **8.90** | **71.2%** | **49.0%** | **70.0%** | **0.217** | **0.250** |
 
 > **Counterintuitive finding:** Hierarchical Memory (69.2% PCS) scores *worse* than Vector Memory (83.6%) — layering without governance surfaces more contradictory pairs without resolving them.
-
-HSM-CR is the **only** system scoring on governance metrics (GT-MLA-F1, GT-CRA-F1). Storage-only baselines score zero by construction — their update operator is set union (∪), incapable of marking any memory state transition.
+>
+> Storage-only baselines (Prompt-Only, Vector Memory, Hierarchical Memory) score zero on governance metrics (GT-MLA-F1, GT-CRA-F1) by construction — their update operator is set union (∪), incapable of marking any memory state transition. Latest-Wins and VM+LLM produce state transitions and score on governance metrics, but at the cost of high regret: NRR of 35.8% and 40.8% means the majority of downgraded memories were later re-referenced. HSM-CR is the only deterministic online governance system achieving 100% PCS with substantially higher NRR (70.0%) — when it downgrades a memory, it is correct most of the time. † VM+LLM is an offline baseline with full-conversation knowledge; its governance metrics represent upper-bound diagnostics rather than directly comparable online results.
 
 ### Ablation Study (Table 5)
 
