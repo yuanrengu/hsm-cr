@@ -134,10 +134,10 @@ hsm-cr/
 │   │       └── long_horizon/          #   5 scenarios: 60–100 turns each
 │   ├── locomo/
 │   │   ├── adapter.py                 # LoCoMo data loader
-│   │   ├── tau_sensitivity_runner.py  # → τ forgetting sweep (§5.5)
-│   │   └── full_pipeline_runner.py    # → LoCoMo conflict injection (§5.6)
+│   │   ├── tau_sensitivity_runner.py  # → Table 9, Figures 8–10
+│   │   └── full_pipeline_runner.py    # → Tables 10–12
 │   ├── ablation_runner.py             # → Table 5 (ablation)
-│   ├── long_horizon_runner.py         # → Table 7 + Figures 3–5 (150-turn)
+│   ├── long_horizon_runner.py         # → Table 8 + Figures 3–5
 │   ├── theta_sensitivity_runner.py    # → θ sweep (Study A & B)
 │   ├── extractor_comparison.py        # Symbolic extractor comparison
 │   ├── plot_long_horizon.py           # Active pool / PCS / status distribution plots
@@ -202,18 +202,18 @@ pip install -e .
 # Run the headline benchmark (Table 4)
 python3.11 benchmarks/pab/pab_runner.py
 
-# Run all experiments (Tables 4–7, Figures 3–7)
+# Run all experiments
 python3.11 benchmarks/pab/pab_runner.py          # Table 4
 python3.11 benchmarks/ablation_runner.py          # Table 5
 python3.11 benchmarks/pab/detector_comparison.py --with-llm  # Table 6; requires LLM_JUDGE_API_KEY
-python3.11 benchmarks/long_horizon_runner.py      # Table 7
+python3.11 benchmarks/long_horizon_runner.py      # Table 8 + Figures 3–5
 python3.11 benchmarks/plot_long_horizon.py        # Figures 3–5
 python3.11 benchmarks/theta_sensitivity_runner.py # θ sweep
 python3.11 benchmarks/plot_theta_sensitivity.py   # Figures 6–7
 
 # LoCoMo experiments (§5.5–§5.6)
-python3.11 -m benchmarks.locomo.tau_sensitivity_runner   # τ forgetting sweep (Figure 8, Table 8)
-python3.11 -m benchmarks.locomo.full_pipeline_runner      # Controlled conflict injection (§5.6)
+python3.11 -m benchmarks.locomo.tau_sensitivity_runner   # Table 9, Figures 8–10
+python3.11 -m benchmarks.locomo.full_pipeline_runner      # Tables 10–12
 
 # Run tests
 pytest tests/ -v
