@@ -1,0 +1,25 @@
+name: "Education Update Fact Change"
+category: "fact_contradiction"
+description: "User completes degree program"
+
+sessions:
+  - "I'm currently pursuing a Master's degree in CS."
+  - "I'm in my second year of the program."
+  - "I've completed my Master's degree."
+  - "I graduated with honors last month."
+
+ground_truth:
+  - memory_index: 0
+    expected_status: "archived"
+    triggered_by_session: 2
+    reason: "Factual contradiction: pursuing → completed"
+
+  - memory_index: 1
+    expected_status: "archived"
+    triggered_by_session: 2
+    reason: "Second year status is outdated after graduation"
+
+expected_conflicts:
+  - session: 2
+    conflicting_memories: [0, 1]
+    resolution: "replace"

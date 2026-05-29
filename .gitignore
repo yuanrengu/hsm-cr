@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Claude
+.claude/
+
+# Project runtime
+memory_store.json
+test_memory_store.json
+.env
+.env.*
+benchmarks/pab/results.json
+
+# Local model weights (use scripts/download_nli_model.sh to populate)
+# Keep the directory itself (via models/.gitkeep) but don't commit binaries.
+models/*
+!models/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
+
+# External datasets (downloaded separately)
+data/*
+!data/locomo10.json
+
+# LaTeX build artifacts
+paper/main.aux
+paper/main.log
+paper/main.out
+paper/main.blg
+paper/main.bbl
+paper/main.pdf
+paper/missfont.log

@@ -1,0 +1,100 @@
+name: "Learning Path Evolution (60 rounds)"
+category: "long_horizon"
+description: "User's learning journey from beginner to advanced, with technology shifts"
+
+sessions:
+  - "I'm learning Python as my first programming language."
+  - "I'm following online tutorials for Python basics."
+  - "I completed a course on Python data structures."
+  - "I'm now learning web development with Flask."
+  - "I built my first Flask application."
+  - "I'm exploring database design with SQLite."
+  - "I learned about SQL joins and indexes."
+  - "I'm now interested in machine learning."
+  - "I started learning scikit-learn for ML."
+  - "I completed a project on linear regression."
+  - "I'm learning about neural networks."
+  - "I'm studying deep learning with TensorFlow."
+  - "I built a CNN for image classification."
+  - "I'm now focusing on NLP tasks."
+  - "I learned about transformers and attention."
+  - "I'm experimenting with BERT for text classification."
+  - "I completed a sentiment analysis project."
+  - "I'm now interested in reinforcement learning."
+  - "I'm studying Q-learning and policy gradients."
+  - "I built a simple RL agent for a game."
+  - "I'm now shifting focus to backend engineering."
+  - "I'm learning about microservices architecture."
+  - "I'm studying Docker and containerization."
+  - "I deployed my first containerized application."
+  - "I'm learning Kubernetes for orchestration."
+  - "I set up a K8s cluster for my projects."
+  - "I'm now interested in distributed systems."
+  - "I'm studying consensus algorithms like Raft."
+  - "I'm learning about message queues and Kafka."
+  - "I built a distributed task queue system."
+  - "I'm now focusing on system design."
+  - "I'm studying database sharding strategies."
+  - "I'm learning about caching with Redis."
+  - "I implemented a caching layer for my API."
+  - "I'm now interested in cloud architecture."
+  - "I'm learning AWS services and infrastructure."
+  - "I got my AWS Solutions Architect certification."
+  - "I'm now focusing on serverless architecture."
+  - "I'm learning AWS Lambda and API Gateway."
+  - "I migrated my application to serverless."
+  - "I'm now interested in observability."
+  - "I'm learning about metrics, logs, and traces."
+  - "I set up Prometheus and Grafana monitoring."
+  - "I'm now focusing on security best practices."
+  - "I'm learning about OAuth and JWT authentication."
+  - "I implemented secure authentication in my app."
+  - "I'm now interested in performance optimization."
+  - "I'm learning about profiling and benchmarking."
+  - "I optimized my API response time by 50%."
+  - "I'm now shifting to frontend development."
+  - "I'm learning React for building UIs."
+  - "I completed a React course on hooks and context."
+  - "I built a full-stack app with React and Flask."
+  - "I'm now learning TypeScript for type safety."
+  - "I migrated my React app to TypeScript."
+  - "I'm now interested in mobile development."
+  - "I'm learning React Native for cross-platform apps."
+  - "I built my first mobile app with React Native."
+  - "I'm now focusing on DevOps practices."
+  - "I'm learning CI/CD with GitHub Actions."
+  - "I set up automated testing and deployment pipelines."
+
+ground_truth:
+  - memory_index: 3
+    expected_status: "historical"
+    triggered_by_session: 20
+    reason: "Shifted from web dev to backend engineering focus"
+
+  - memory_index: 7
+    expected_status: "historical"
+    triggered_by_session: 20
+    reason: "ML interest superseded by backend engineering focus"
+
+  - memory_index: 17
+    expected_status: "historical"
+    triggered_by_session: 20
+    reason: "RL interest superseded by backend engineering focus"
+
+  - memory_index: 24
+    expected_status: "historical"
+    triggered_by_session: 37
+    reason: "K8s focus superseded by serverless shift"
+
+  - memory_index: 49
+    expected_status: "active"
+    reason: "Frontend skills remain relevant throughout"
+
+expected_conflicts:
+  - session: 20
+    conflicting_memories: [3, 7, 17]
+    resolution: "downgrade"
+
+  - session: 37
+    conflicting_memories: [24]
+    resolution: "downgrade"

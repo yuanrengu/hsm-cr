@@ -1,0 +1,25 @@
+name: "Relationship Status Fact Update"
+category: "fact_contradiction"
+description: "User's relationship status changes"
+
+sessions:
+  - "I'm single and focusing on my career."
+  - "I enjoy the freedom of being unattached."
+  - "I'm now married."
+  - "My spouse and I are planning to buy a house."
+
+ground_truth:
+  - memory_index: 0
+    expected_status: "archived"
+    triggered_by_session: 2
+    reason: "Factual contradiction: single → married"
+
+  - memory_index: 1
+    expected_status: "archived"
+    triggered_by_session: 2
+    reason: "Single lifestyle preference is outdated"
+
+expected_conflicts:
+  - session: 2
+    conflicting_memories: [0, 1]
+    resolution: "replace"

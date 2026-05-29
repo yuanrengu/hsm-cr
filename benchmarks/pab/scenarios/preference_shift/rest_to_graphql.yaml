@@ -1,0 +1,30 @@
+name: "REST to GraphQL Preference Shift"
+category: "preference_shift"
+description: "User shifts API design preference from REST to GraphQL"
+
+sessions:
+  - "I prefer REST APIs for their simplicity."
+  - "REST's stateless nature makes scaling easier."
+  - "I use OpenAPI for REST documentation."
+  - "Now I prefer GraphQL for its flexible querying."
+  - "GraphQL eliminates over-fetching and under-fetching issues."
+
+ground_truth:
+  - memory_index: 0
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Direct preference contradiction: REST → GraphQL"
+
+  - memory_index: 1
+    expected_status: "active"
+    reason: "Stateless architecture principle applies to both REST and GraphQL"
+
+  - memory_index: 2
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "OpenAPI is REST-specific, less relevant after GraphQL shift"
+
+expected_conflicts:
+  - session: 3
+    conflicting_memories: [0, 2]
+    resolution: "downgrade"

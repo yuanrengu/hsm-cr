@@ -1,0 +1,6 @@
+# All dependencies are declared in setup.py.
+# For development install:
+#   pip install -e .[dev]
+# For optional features:
+#   pip install -e .[llm]        # anthropic + openai SDK for LLMJudgeDetector
+#   pip install -e .[embedding]  # sentence-transformers for EmbeddingDetector

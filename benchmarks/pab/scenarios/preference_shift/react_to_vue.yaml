@@ -1,0 +1,30 @@
+name: "React to Vue.js Preference Shift"
+category: "preference_shift"
+description: "User shifts frontend framework preference from React to Vue.js"
+
+sessions:
+  - "I prefer React for frontend development."
+  - "React's component model is very intuitive to me."
+  - "I use Redux for state management in React apps."
+  - "Now I prefer Vue.js for its simplicity and template syntax."
+  - "Vue's single-file components are more organized than React."
+
+ground_truth:
+  - memory_index: 0
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Direct preference contradiction: React → Vue.js"
+
+  - memory_index: 1
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "React-specific praise becomes less relevant after Vue preference"
+
+  - memory_index: 2
+    expected_status: "active"
+    reason: "Redux knowledge is transferable, not contradicted by Vue preference"
+
+expected_conflicts:
+  - session: 3
+    conflicting_memories: [0, 1]
+    resolution: "downgrade"

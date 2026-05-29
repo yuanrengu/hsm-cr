@@ -1,0 +1,31 @@
+name: "Research to Industry Goal Evolution"
+category: "goal_evolution"
+description: "User transitions from academic research to industry role"
+
+sessions:
+  - "I want to stay in academia and do research."
+  - "Publishing papers is my main priority."
+  - "I'm looking for postdoc positions."
+  - "I've decided to join industry as a research engineer."
+  - "I want to work on applied ML problems with real impact."
+
+ground_truth:
+  - memory_index: 0
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Goal contradiction: academia → industry"
+
+  - memory_index: 1
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Publishing priority is academia-specific"
+
+  - memory_index: 2
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Postdoc search contradicts industry decision"
+
+expected_conflicts:
+  - session: 3
+    conflicting_memories: [0, 1, 2]
+    resolution: "downgrade"

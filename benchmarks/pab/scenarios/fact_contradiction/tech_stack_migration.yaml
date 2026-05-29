@@ -1,0 +1,25 @@
+name: "Tech Stack Migration Fact Update"
+category: "fact_contradiction"
+description: "Company migrates to new technology stack"
+
+sessions:
+  - "Our company uses Python 2.7 for all services."
+  - "We have legacy code that depends on Python 2."
+  - "We've completed migration to Python 3.11."
+  - "All our services now run on Python 3.11."
+
+ground_truth:
+  - memory_index: 0
+    expected_status: "archived"
+    triggered_by_session: 2
+    reason: "Factual contradiction: Python 2.7 → Python 3.11"
+
+  - memory_index: 1
+    expected_status: "archived"
+    triggered_by_session: 2
+    reason: "Legacy Python 2 dependency is outdated after migration"
+
+expected_conflicts:
+  - session: 2
+    conflicting_memories: [0, 1]
+    resolution: "replace"

@@ -1,0 +1,30 @@
+name: "PostgreSQL to MongoDB Preference Shift"
+category: "preference_shift"
+description: "User shifts database preference from PostgreSQL to MongoDB"
+
+sessions:
+  - "I prefer PostgreSQL for its ACID guarantees."
+  - "SQL joins make complex queries easier to write."
+  - "PostgreSQL's JSON support is excellent."
+  - "Now I prefer MongoDB for its flexible schema."
+  - "MongoDB's document model fits my use case better."
+
+ground_truth:
+  - memory_index: 0
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Direct preference contradiction: PostgreSQL → MongoDB"
+
+  - memory_index: 1
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "SQL joins are PostgreSQL-specific, not applicable to MongoDB"
+
+  - memory_index: 2
+    expected_status: "active"
+    reason: "JSON support observation is still relevant (MongoDB is JSON-native)"
+
+expected_conflicts:
+  - session: 3
+    conflicting_memories: [0, 1]
+    resolution: "downgrade"

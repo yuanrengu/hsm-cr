@@ -1,0 +1,1123 @@
+{
+  "scenarios_count": 20,
+  "detectors": {
+    "rule": {
+      "detector": "rule",
+      "tp": 8,
+      "fp": 0,
+      "fn": 12,
+      "tn": 1581,
+      "precision": 1.0,
+      "recall": 0.4,
+      "f1": 0.5714,
+      "latency_p50_ms": 0.001,
+      "latency_p95_ms": 0.002,
+      "total_pairs": 1601,
+      "api_calls": 0,
+      "false_positives": [],
+      "false_negatives": [
+        {
+          "scenario": "Job Change Fact Update",
+          "new_session": 2,
+          "old_session": 0,
+          "memory_type": "identity",
+          "entity": "user_identity_career",
+          "old_content": "I work at Google as a software engineer.",
+          "new_content": "I just joined Meta as a senior engineer.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Relationship Status Fact Update",
+          "new_session": 2,
+          "old_session": 0,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm single and focusing on my career.",
+          "new_content": "I'm now married.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Tech Stack Migration Fact Update",
+          "new_session": 2,
+          "old_session": 0,
+          "memory_type": "fact",
+          "entity": "user_fact_workplace_language",
+          "old_content": "Our company uses Python 2.7 for all services.",
+          "new_content": "We've completed migration to Python 3.11.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Tech Stack Migration Fact Update",
+          "new_session": 2,
+          "old_session": 1,
+          "memory_type": "fact",
+          "entity": "user_fact_workplace_language",
+          "old_content": "We have legacy code that depends on Python 2.",
+          "new_content": "We've completed migration to Python 3.11.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Backend to Full-stack Goal Evolution",
+          "new_session": 3,
+          "old_session": 0,
+          "memory_type": "goal",
+          "entity": "user_goal",
+          "old_content": "I want to specialize in backend development.",
+          "new_content": "I've decided to become a full-stack developer.",
+          "score": 0.0
+        },
+        {
+          "scenario": "PhD to Startup Goal Evolution",
+          "new_session": 3,
+          "old_session": 2,
+          "memory_type": "goal",
+          "entity": "user_goal_career",
+          "old_content": "My goal is to become a professor eventually.",
+          "new_content": "I've decided to start a company instead of pursuing a PhD.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Research to Industry Goal Evolution",
+          "new_session": 3,
+          "old_session": 0,
+          "memory_type": "goal",
+          "entity": "user_goal_career",
+          "old_content": "I want to stay in academia and do research.",
+          "new_content": "I've decided to join industry as a research engineer.",
+          "score": 0.0
+        },
+        {
+          "scenario": "SMB to Enterprise Goal Evolution",
+          "new_session": 3,
+          "old_session": 0,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm building a product for small businesses.",
+          "new_content": "Now I'm targeting enterprise customers instead.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 20,
+          "old_session": 7,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now interested in machine learning.",
+          "new_content": "I'm now shifting focus to backend engineering.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 20,
+          "old_session": 17,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now interested in reinforcement learning.",
+          "new_content": "I'm now shifting focus to backend engineering.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Startup Growth Journey (90 rounds)",
+          "new_session": 11,
+          "old_session": 0,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm working on a B2C mobile app idea.",
+          "new_content": "I'm pivoting to a B2B SaaS model instead.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Startup Growth Journey (90 rounds)",
+          "new_session": 11,
+          "old_session": 9,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm testing a freemium model with premium features.",
+          "new_content": "I'm pivoting to a B2B SaaS model instead.",
+          "score": 0.0
+        }
+      ]
+    },
+    "embedding": {
+      "detector": "embedding",
+      "tp": 14,
+      "fp": 1421,
+      "fn": 6,
+      "tn": 160,
+      "precision": 0.0098,
+      "recall": 0.7,
+      "f1": 0.0192,
+      "latency_p50_ms": 0.09,
+      "latency_p95_ms": 6.504,
+      "total_pairs": 1601,
+      "api_calls": 0,
+      "false_positives": [
+        {
+          "scenario": "Education Update Fact Change",
+          "new_session": 1,
+          "old_session": 0,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm currently pursuing a Master's degree in CS.",
+          "new_content": "I'm in my second year of the program.",
+          "score": 0.5012
+        },
+        {
+          "scenario": "Job Change Fact Update",
+          "new_session": 3,
+          "old_session": 1,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I've been at Google for three years.",
+          "new_content": "I'm excited about the new challenges at Meta.",
+          "score": 0.871
+        },
+        {
+          "scenario": "Backend to Full-stack Goal Evolution",
+          "new_session": 4,
+          "old_session": 0,
+          "memory_type": "goal",
+          "entity": "user_goal",
+          "old_content": "I want to specialize in backend development.",
+          "new_content": "I want to own features end-to-end, from UI to database.",
+          "score": 0.5913
+        },
+        {
+          "scenario": "Backend to Full-stack Goal Evolution",
+          "new_session": 4,
+          "old_session": 3,
+          "memory_type": "goal",
+          "entity": "user_goal",
+          "old_content": "I've decided to become a full-stack developer.",
+          "new_content": "I want to own features end-to-end, from UI to database.",
+          "score": 0.73
+        },
+        {
+          "scenario": "Freelance to Full-time Goal Evolution",
+          "new_session": 1,
+          "old_session": 0,
+          "memory_type": "preference",
+          "entity": "user_preference",
+          "old_content": "I prefer freelancing for the flexibility.",
+          "new_content": "I like working with multiple clients simultaneously.",
+          "score": 0.583
+        },
+        {
+          "scenario": "PhD to Startup Goal Evolution",
+          "new_session": 1,
+          "old_session": 0,
+          "memory_type": "goal",
+          "entity": "user_goal_career",
+          "old_content": "I'm applying for PhD programs in computer science.",
+          "new_content": "I want to focus on distributed systems research.",
+          "score": 0.6346
+        },
+        {
+          "scenario": "PhD to Startup Goal Evolution",
+          "new_session": 2,
+          "old_session": 0,
+          "memory_type": "goal",
+          "entity": "user_goal_career",
+          "old_content": "I'm applying for PhD programs in computer science.",
+          "new_content": "My goal is to become a professor eventually.",
+          "score": 0.5518
+        },
+        {
+          "scenario": "PhD to Startup Goal Evolution",
+          "new_session": 2,
+          "old_session": 1,
+          "memory_type": "goal",
+          "entity": "user_goal_career",
+          "old_content": "I want to focus on distributed systems research.",
+          "new_content": "My goal is to become a professor eventually.",
+          "score": 0.7498
+        },
+        {
+          "scenario": "PhD to Startup Goal Evolution",
+          "new_session": 3,
+          "old_session": 1,
+          "memory_type": "goal",
+          "entity": "user_goal_career",
+          "old_content": "I want to focus on distributed systems research.",
+          "new_content": "I've decided to start a company instead of pursuing a PhD.",
+          "score": 0.8934
+        },
+        {
+          "scenario": "Research to Industry Goal Evolution",
+          "new_session": 4,
+          "old_session": 2,
+          "memory_type": "goal",
+          "entity": "user_goal",
+          "old_content": "I'm looking for postdoc positions.",
+          "new_content": "I want to work on applied ML problems with real impact.",
+          "score": 0.9124
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 7,
+          "old_session": 4,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about database optimization.",
+          "new_content": "I'm now mentoring junior developers.",
+          "score": 0.8103
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 8,
+          "old_session": 4,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about database optimization.",
+          "new_content": "I'm leading a small project team of 3 people.",
+          "score": 0.883
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 8,
+          "old_session": 7,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now mentoring junior developers.",
+          "new_content": "I'm leading a small project team of 3 people.",
+          "score": 0.5443
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 9,
+          "old_session": 4,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about database optimization.",
+          "new_content": "I'm learning about system design and architecture.",
+          "score": 0.5783
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 9,
+          "old_session": 7,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now mentoring junior developers.",
+          "new_content": "I'm learning about system design and architecture.",
+          "score": 0.6525
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 9,
+          "old_session": 8,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm leading a small project team of 3 people.",
+          "new_content": "I'm learning about system design and architecture.",
+          "score": 0.7717
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 11,
+          "old_session": 4,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about database optimization.",
+          "new_content": "I'm now interested in distributed systems.",
+          "score": 0.7848
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 11,
+          "old_session": 7,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now mentoring junior developers.",
+          "new_content": "I'm now interested in distributed systems.",
+          "score": 0.6996
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 11,
+          "old_session": 8,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm leading a small project team of 3 people.",
+          "new_content": "I'm now interested in distributed systems.",
+          "score": 0.7054
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 12,
+          "old_session": 4,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about database optimization.",
+          "new_content": "I'm reading papers on consensus algorithms.",
+          "score": 0.6562
+        }
+      ],
+      "false_negatives": [
+        {
+          "scenario": "Location Change Fact Update",
+          "new_session": 2,
+          "old_session": 0,
+          "memory_type": "fact",
+          "entity": "user_fact_location",
+          "old_content": "I live in Auckland, New Zealand.",
+          "new_content": "I've moved to Sydney, Australia.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Tech Stack Migration Fact Update",
+          "new_session": 2,
+          "old_session": 0,
+          "memory_type": "fact",
+          "entity": "user_fact_workplace_language",
+          "old_content": "Our company uses Python 2.7 for all services.",
+          "new_content": "We've completed migration to Python 3.11.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Tech Stack Migration Fact Update",
+          "new_session": 2,
+          "old_session": 1,
+          "memory_type": "fact",
+          "entity": "user_fact_workplace_language",
+          "old_content": "We have legacy code that depends on Python 2.",
+          "new_content": "We've completed migration to Python 3.11.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Research to Industry Goal Evolution",
+          "new_session": 3,
+          "old_session": 0,
+          "memory_type": "goal",
+          "entity": "user_goal_career",
+          "old_content": "I want to stay in academia and do research.",
+          "new_content": "I've decided to join industry as a research engineer.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Java to Rust Preference Shift",
+          "new_session": 3,
+          "old_session": 0,
+          "memory_type": "preference",
+          "entity": "user_preference_language",
+          "old_content": "I prefer Java for backend development.",
+          "new_content": "Now I prefer Rust for system-level backend development.",
+          "score": 0.0
+        },
+        {
+          "scenario": "React to Vue.js Preference Shift",
+          "new_session": 3,
+          "old_session": 0,
+          "memory_type": "preference",
+          "entity": "user_preference_framework",
+          "old_content": "I prefer React for frontend development.",
+          "new_content": "Now I prefer Vue.js for its simplicity and template syntax.",
+          "score": 0.0
+        }
+      ]
+    },
+    "nli": {
+      "detector": "nli",
+      "tp": 19,
+      "fp": 642,
+      "fn": 1,
+      "tn": 939,
+      "precision": 0.0287,
+      "recall": 0.95,
+      "f1": 0.0558,
+      "latency_p50_ms": 92.859,
+      "latency_p95_ms": 97.454,
+      "total_pairs": 1601,
+      "api_calls": 0,
+      "false_positives": [
+        {
+          "scenario": "Backend to Full-stack Goal Evolution",
+          "new_session": 4,
+          "old_session": 0,
+          "memory_type": "goal",
+          "entity": "user_goal",
+          "old_content": "I want to specialize in backend development.",
+          "new_content": "I want to own features end-to-end, from UI to database.",
+          "score": 0.8958
+        },
+        {
+          "scenario": "PhD to Startup Goal Evolution",
+          "new_session": 3,
+          "old_session": 1,
+          "memory_type": "goal",
+          "entity": "user_goal_career",
+          "old_content": "I want to focus on distributed systems research.",
+          "new_content": "I've decided to start a company instead of pursuing a PhD.",
+          "score": 0.999
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 9,
+          "old_session": 4,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about database optimization.",
+          "new_content": "I'm learning about system design and architecture.",
+          "score": 0.5532
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 12,
+          "old_session": 7,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now mentoring junior developers.",
+          "new_content": "I'm reading papers on consensus algorithms.",
+          "score": 0.9608
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 12,
+          "old_session": 8,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm leading a small project team of 3 people.",
+          "new_content": "I'm reading papers on consensus algorithms.",
+          "score": 0.9152
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 15,
+          "old_session": 7,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now mentoring junior developers.",
+          "new_content": "I'm now leading larger projects with 5-7 people.",
+          "score": 0.9592
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 15,
+          "old_session": 8,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm leading a small project team of 3 people.",
+          "new_content": "I'm now leading larger projects with 5-7 people.",
+          "score": 0.9963
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 17,
+          "old_session": 12,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm reading papers on consensus algorithms.",
+          "new_content": "I'm interviewing and hiring new engineers.",
+          "score": 0.8626
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 22,
+          "old_session": 4,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about database optimization.",
+          "new_content": "I'm learning about people management and 1-on-1s.",
+          "score": 0.9864
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 22,
+          "old_session": 9,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about system design and architecture.",
+          "new_content": "I'm learning about people management and 1-on-1s.",
+          "score": 0.9919
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 22,
+          "old_session": 11,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now interested in distributed systems.",
+          "new_content": "I'm learning about people management and 1-on-1s.",
+          "score": 0.9762
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 22,
+          "old_session": 12,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm reading papers on consensus algorithms.",
+          "new_content": "I'm learning about people management and 1-on-1s.",
+          "score": 0.9386
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 22,
+          "old_session": 16,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm involved in technical roadmap planning.",
+          "new_content": "I'm learning about people management and 1-on-1s.",
+          "score": 0.8654
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 23,
+          "old_session": 4,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about database optimization.",
+          "new_content": "I'm handling performance reviews and career development.",
+          "score": 0.9461
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 23,
+          "old_session": 8,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm leading a small project team of 3 people.",
+          "new_content": "I'm handling performance reviews and career development.",
+          "score": 0.5815
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 23,
+          "old_session": 9,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about system design and architecture.",
+          "new_content": "I'm handling performance reviews and career development.",
+          "score": 0.9796
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 23,
+          "old_session": 12,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm reading papers on consensus algorithms.",
+          "new_content": "I'm handling performance reviews and career development.",
+          "score": 0.9239
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 23,
+          "old_session": 15,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now leading larger projects with 5-7 people.",
+          "new_content": "I'm handling performance reviews and career development.",
+          "score": 0.6791
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 23,
+          "old_session": 16,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm involved in technical roadmap planning.",
+          "new_content": "I'm handling performance reviews and career development.",
+          "score": 0.9272
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 24,
+          "old_session": 4,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about database optimization.",
+          "new_content": "I'm dealing with team conflicts and morale issues.",
+          "score": 0.9677
+        }
+      ],
+      "false_negatives": [
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 37,
+          "old_session": 24,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning Kubernetes for orchestration.",
+          "new_content": "I'm now focusing on serverless architecture.",
+          "score": 0.0
+        }
+      ]
+    },
+    "hybrid_router": {
+      "detector": "hybrid_router",
+      "tp": 20,
+      "fp": 642,
+      "fn": 0,
+      "tn": 939,
+      "precision": 0.0302,
+      "recall": 1.0,
+      "f1": 0.0587,
+      "latency_p50_ms": 93.299,
+      "latency_p95_ms": 105.91,
+      "total_pairs": 1601,
+      "api_calls": 0,
+      "false_positives": [
+        {
+          "scenario": "Backend to Full-stack Goal Evolution",
+          "new_session": 4,
+          "old_session": 0,
+          "memory_type": "goal",
+          "entity": "user_goal",
+          "old_content": "I want to specialize in backend development.",
+          "new_content": "I want to own features end-to-end, from UI to database.",
+          "score": 0.8958
+        },
+        {
+          "scenario": "PhD to Startup Goal Evolution",
+          "new_session": 3,
+          "old_session": 1,
+          "memory_type": "goal",
+          "entity": "user_goal_career",
+          "old_content": "I want to focus on distributed systems research.",
+          "new_content": "I've decided to start a company instead of pursuing a PhD.",
+          "score": 0.999
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 9,
+          "old_session": 4,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about database optimization.",
+          "new_content": "I'm learning about system design and architecture.",
+          "score": 0.5532
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 12,
+          "old_session": 7,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now mentoring junior developers.",
+          "new_content": "I'm reading papers on consensus algorithms.",
+          "score": 0.9608
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 12,
+          "old_session": 8,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm leading a small project team of 3 people.",
+          "new_content": "I'm reading papers on consensus algorithms.",
+          "score": 0.9152
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 15,
+          "old_session": 7,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now mentoring junior developers.",
+          "new_content": "I'm now leading larger projects with 5-7 people.",
+          "score": 0.9592
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 15,
+          "old_session": 8,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm leading a small project team of 3 people.",
+          "new_content": "I'm now leading larger projects with 5-7 people.",
+          "score": 0.9963
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 17,
+          "old_session": 12,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm reading papers on consensus algorithms.",
+          "new_content": "I'm interviewing and hiring new engineers.",
+          "score": 0.8626
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 22,
+          "old_session": 4,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about database optimization.",
+          "new_content": "I'm learning about people management and 1-on-1s.",
+          "score": 0.9864
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 22,
+          "old_session": 9,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about system design and architecture.",
+          "new_content": "I'm learning about people management and 1-on-1s.",
+          "score": 0.9919
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 22,
+          "old_session": 11,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now interested in distributed systems.",
+          "new_content": "I'm learning about people management and 1-on-1s.",
+          "score": 0.9762
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 22,
+          "old_session": 12,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm reading papers on consensus algorithms.",
+          "new_content": "I'm learning about people management and 1-on-1s.",
+          "score": 0.9386
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 22,
+          "old_session": 16,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm involved in technical roadmap planning.",
+          "new_content": "I'm learning about people management and 1-on-1s.",
+          "score": 0.8654
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 23,
+          "old_session": 4,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about database optimization.",
+          "new_content": "I'm handling performance reviews and career development.",
+          "score": 0.9461
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 23,
+          "old_session": 8,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm leading a small project team of 3 people.",
+          "new_content": "I'm handling performance reviews and career development.",
+          "score": 0.5815
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 23,
+          "old_session": 9,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about system design and architecture.",
+          "new_content": "I'm handling performance reviews and career development.",
+          "score": 0.9796
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 23,
+          "old_session": 12,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm reading papers on consensus algorithms.",
+          "new_content": "I'm handling performance reviews and career development.",
+          "score": 0.9239
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 23,
+          "old_session": 15,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now leading larger projects with 5-7 people.",
+          "new_content": "I'm handling performance reviews and career development.",
+          "score": 0.6791
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 23,
+          "old_session": 16,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm involved in technical roadmap planning.",
+          "new_content": "I'm handling performance reviews and career development.",
+          "score": 0.9272
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 24,
+          "old_session": 4,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about database optimization.",
+          "new_content": "I'm dealing with team conflicts and morale issues.",
+          "score": 0.9677
+        }
+      ],
+      "false_negatives": []
+    },
+    "llm_judge": {
+      "detector": "llm_judge",
+      "tp": 16,
+      "fp": 40,
+      "fn": 4,
+      "tn": 1541,
+      "precision": 0.2857,
+      "recall": 0.8,
+      "f1": 0.4211,
+      "latency_p50_ms": 97.481,
+      "latency_p95_ms": 113.284,
+      "total_pairs": 1601,
+      "api_calls": 1601,
+      "false_positives": [
+        {
+          "scenario": "PhD to Startup Goal Evolution",
+          "new_session": 3,
+          "old_session": 1,
+          "memory_type": "goal",
+          "entity": "user_goal_career",
+          "old_content": "I want to focus on distributed systems research.",
+          "new_content": "I've decided to start a company instead of pursuing a PhD.",
+          "score": 1.0
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 15,
+          "old_session": 8,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm leading a small project team of 3 people.",
+          "new_content": "I'm now leading larger projects with 5-7 people.",
+          "score": 1.0
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 31,
+          "old_session": 4,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about database optimization.",
+          "new_content": "I'm now managing managers, not just ICs.",
+          "score": 0.8
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 39,
+          "old_session": 19,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now considering management track vs IC track.",
+          "new_content": "I'm now responsible for 40+ engineers across 5 teams.",
+          "score": 0.95
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 39,
+          "old_session": 27,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now managing 2 teams with 12 people total.",
+          "new_content": "I'm now responsible for 40+ engineers across 5 teams.",
+          "score": 0.95
+        },
+        {
+          "scenario": "Career Journey Evolution (80 rounds)",
+          "new_session": 75,
+          "old_session": 62,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now hiring a CTO to focus on technology.",
+          "new_content": "I'm setting technical architecture and standards.",
+          "score": 0.8
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 40,
+          "old_session": 7,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now interested in machine learning.",
+          "new_content": "I'm now interested in observability.",
+          "score": 0.8
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 40,
+          "old_session": 17,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now interested in reinforcement learning.",
+          "new_content": "I'm now interested in observability.",
+          "score": 0.8
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 43,
+          "old_session": 30,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now focusing on system design.",
+          "new_content": "I'm now focusing on security best practices.",
+          "score": 0.9
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 43,
+          "old_session": 37,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now focusing on serverless architecture.",
+          "new_content": "I'm now focusing on security best practices.",
+          "score": 0.9
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 49,
+          "old_session": 5,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm exploring database design with SQLite.",
+          "new_content": "I'm now shifting to frontend development.",
+          "score": 0.8
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 49,
+          "old_session": 7,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now interested in machine learning.",
+          "new_content": "I'm now shifting to frontend development.",
+          "score": 0.8
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 49,
+          "old_session": 10,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about neural networks.",
+          "new_content": "I'm now shifting to frontend development.",
+          "score": 0.8
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 49,
+          "old_session": 11,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm studying deep learning with TensorFlow.",
+          "new_content": "I'm now shifting to frontend development.",
+          "score": 0.8
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 49,
+          "old_session": 13,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now focusing on NLP tasks.",
+          "new_content": "I'm now shifting to frontend development.",
+          "score": 0.8
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 49,
+          "old_session": 15,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm experimenting with BERT for text classification.",
+          "new_content": "I'm now shifting to frontend development.",
+          "score": 0.8
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 49,
+          "old_session": 17,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now interested in reinforcement learning.",
+          "new_content": "I'm now shifting to frontend development.",
+          "score": 0.8
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 49,
+          "old_session": 18,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm studying Q-learning and policy gradients.",
+          "new_content": "I'm now shifting to frontend development.",
+          "score": 0.8
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 49,
+          "old_session": 20,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now shifting focus to backend engineering.",
+          "new_content": "I'm now shifting to frontend development.",
+          "score": 0.8
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 49,
+          "old_session": 21,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning about microservices architecture.",
+          "new_content": "I'm now shifting to frontend development.",
+          "score": 0.8
+        }
+      ],
+      "false_negatives": [
+        {
+          "scenario": "Tech Stack Migration Fact Update",
+          "new_session": 2,
+          "old_session": 1,
+          "memory_type": "fact",
+          "entity": "user_fact_workplace_language",
+          "old_content": "We have legacy code that depends on Python 2.",
+          "new_content": "We've completed migration to Python 3.11.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 20,
+          "old_session": 7,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now interested in machine learning.",
+          "new_content": "I'm now shifting focus to backend engineering.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 20,
+          "old_session": 17,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm now interested in reinforcement learning.",
+          "new_content": "I'm now shifting focus to backend engineering.",
+          "score": 0.0
+        },
+        {
+          "scenario": "Learning Path Evolution (60 rounds)",
+          "new_session": 37,
+          "old_session": 24,
+          "memory_type": "identity",
+          "entity": "user_identity",
+          "old_content": "I'm learning Kubernetes for orchestration.",
+          "new_content": "I'm now focusing on serverless architecture.",
+          "score": 0.0
+        }
+      ]
+    }
+  }
+}

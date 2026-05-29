@@ -1,0 +1,105 @@
+name: "Skill Development Journey (70 rounds)"
+category: "long_horizon"
+description: "Developer's skill evolution across multiple technology stacks"
+
+sessions:
+  - "我开始学习前端开发。"
+  - "我正在学习 HTML 和 CSS 基础。"
+  - "我完成了第一个静态网页。"
+  - "我现在学习 JavaScript。"
+  - "我学会了 DOM 操作和事件处理。"
+  - "我构建了一个交互式待办事项应用。"
+  - "我现在学习 jQuery 库。"
+  - "jQuery 让 DOM 操作更简单。"
+  - "我用 jQuery 重构了我的项目。"
+  - "我现在学习响应式设计。"
+  - "我学会了 CSS Grid 和 Flexbox。"
+  - "我的网站现在支持移动端。"
+  - "我现在学习前端框架。"
+  - "我选择学习 React。"
+  - "React 的组件化思想很棒。"
+  - "我用 React 构建了一个 SPA 应用。"
+  - "我现在学习状态管理。"
+  - "我正在学习 Redux。"
+  - "Redux 让状态管理更可预测。"
+  - "我现在学习后端开发。"
+  - "我选择 Node.js 作为后端语言。"
+  - "Express 框架很容易上手。"
+  - "我构建了第一个 REST API。"
+  - "我现在学习数据库。"
+  - "我正在学习 MongoDB。"
+  - "NoSQL 的灵活性很适合快速开发。"
+  - "我集成了 MongoDB 到我的 API。"
+  - "我现在学习身份验证。"
+  - "我实现了 JWT 认证系统。"
+  - "我现在转向 SQL 数据库。"
+  - "我正在学习 PostgreSQL。"
+  - "关系型数据库更适合复杂查询。"
+  - "我迁移项目到 PostgreSQL。"
+  - "我现在学习 ORM。"
+  - "我正在使用 Sequelize。"
+  - "ORM 让数据库操作更简单。"
+  - "我现在学习 TypeScript。"
+  - "类型系统帮助我避免很多 bug。"
+  - "我将整个项目迁移到 TypeScript。"
+  - "我现在学习测试。"
+  - "我正在学习 Jest 和单元测试。"
+  - "测试覆盖率达到 80%。"
+  - "我现在学习 Docker。"
+  - "容器化让部署更简单。"
+  - "我将应用容器化。"
+  - "我现在学习 CI/CD。"
+  - "我设置了 GitHub Actions 流水线。"
+  - "自动化测试和部署节省很多时间。"
+  - "我现在转向云服务。"
+  - "我正在学习 AWS。"
+  - "我部署应用到 EC2。"
+  - "我现在学习无服务器架构。"
+  - "我正在学习 AWS Lambda。"
+  - "Serverless 降低了运维成本。"
+  - "我将 API 迁移到 Lambda。"
+  - "我现在学习微服务。"
+  - "我正在拆分单体应用。"
+  - "微服务让团队更独立。"
+  - "我现在学习消息队列。"
+  - "我正在使用 RabbitMQ。"
+  - "异步处理提升了系统性能。"
+  - "我现在学习缓存。"
+  - "我正在使用 Redis。"
+  - "缓存让 API 响应快了 10 倍。"
+  - "我现在学习监控。"
+  - "我设置了 Prometheus 和 Grafana。"
+  - "可观测性让问题排查更容易。"
+  - "我现在回到前端。"
+  - "我正在学习 Next.js。"
+  - "SSR 提升了 SEO 和性能。"
+  - "我用 Next.js 重构了前端。"
+
+ground_truth:
+  - memory_index: 6
+    expected_status: "historical"
+    triggered_by_session: 13
+    reason: "jQuery superseded by React framework"
+
+  - memory_index: 24
+    expected_status: "historical"
+    triggered_by_session: 29
+    reason: "MongoDB superseded by PostgreSQL"
+
+  - memory_index: 50
+    expected_status: "historical"
+    triggered_by_session: 54
+    reason: "EC2 deployment superseded by serverless"
+
+expected_conflicts:
+  - session: 13
+    conflicting_memories: [6]
+    resolution: "downgrade"
+
+  - session: 29
+    conflicting_memories: [24]
+    resolution: "downgrade"
+
+  - session: 54
+    conflicting_memories: [50]
+    resolution: "downgrade"

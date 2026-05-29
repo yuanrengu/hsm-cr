@@ -1,0 +1,458 @@
+{
+  "HSM-CR": [
+    {
+      "round": 10,
+      "active_count": 10,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8088999999999998,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 20,
+      "active_count": 20,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8109749999999998,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 30,
+      "active_count": 30,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8096166666666669,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 40,
+      "active_count": 39,
+      "historical_count": 1,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8094076923076927,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 50,
+      "active_count": 49,
+      "historical_count": 1,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8101510204081633,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 60,
+      "active_count": 58,
+      "historical_count": 2,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8099275862068964,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 70,
+      "active_count": 68,
+      "historical_count": 2,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8097764705882351,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 80,
+      "active_count": 77,
+      "historical_count": 3,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.810450649350649,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 90,
+      "active_count": 86,
+      "historical_count": 4,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8102686046511621,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 100,
+      "active_count": 95,
+      "historical_count": 5,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8107684210526305,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 110,
+      "active_count": 104,
+      "historical_count": 6,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8111817307692294,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 120,
+      "active_count": 113,
+      "historical_count": 7,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8109849557522107,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 130,
+      "active_count": 123,
+      "historical_count": 7,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8106528455284535,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 140,
+      "active_count": 133,
+      "historical_count": 7,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8108330827067649,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 150,
+      "active_count": 143,
+      "historical_count": 7,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8106979020978999,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    }
+  ],
+  "Vector Memory": [
+    {
+      "round": 10,
+      "active_count": 10,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.0,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 20,
+      "active_count": 20,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.0,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 30,
+      "active_count": 30,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.0,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 40,
+      "active_count": 40,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.0,
+      "pcs": 99.59016393442623,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 50,
+      "active_count": 50,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.0,
+      "pcs": 99.74874371859298,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 60,
+      "active_count": 60,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.0,
+      "pcs": 99.65337954939342,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 70,
+      "active_count": 70,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.0,
+      "pcs": 99.75093399750934,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 80,
+      "active_count": 80,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.0,
+      "pcs": 99.71883786316776,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 90,
+      "active_count": 90,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.0,
+      "pcs": 99.70760233918129,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 100,
+      "active_count": 100,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.0,
+      "pcs": 99.7070884592853,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 110,
+      "active_count": 110,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.0,
+      "pcs": 99.6641074856046,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 120,
+      "active_count": 120,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.0,
+      "pcs": 99.67961553864637,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 130,
+      "active_count": 130,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.0,
+      "pcs": 99.73172367538564,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 140,
+      "active_count": 140,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.0,
+      "pcs": 99.76971790443294,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 150,
+      "active_count": 150,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.0,
+      "pcs": 99.80009995002499,
+      "p_at_5": 100.0
+    }
+  ],
+  "Hierarchical Memory": [
+    {
+      "round": 10,
+      "active_count": 10,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8088999999999998,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 20,
+      "active_count": 20,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8109749999999998,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 30,
+      "active_count": 30,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8096166666666669,
+      "pcs": 100.0,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 40,
+      "active_count": 40,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8089375000000004,
+      "pcs": 99.59016393442623,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 50,
+      "active_count": 50,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8097600000000001,
+      "pcs": 99.74874371859298,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 60,
+      "active_count": 60,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8092833333333332,
+      "pcs": 99.65337954939342,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 70,
+      "active_count": 70,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8092285714285712,
+      "pcs": 99.75093399750934,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 80,
+      "active_count": 80,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8097062499999996,
+      "pcs": 99.71883786316776,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 90,
+      "active_count": 90,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8096166666666659,
+      "pcs": 99.70760233918129,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 100,
+      "active_count": 100,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8099599999999988,
+      "pcs": 99.7070884592853,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 110,
+      "active_count": 110,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8102409090909076,
+      "pcs": 99.6641074856046,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 120,
+      "active_count": 120,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8101291666666649,
+      "pcs": 99.67961553864637,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 130,
+      "active_count": 130,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8098807692307674,
+      "pcs": 99.73172367538564,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 140,
+      "active_count": 140,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8101071428571408,
+      "pcs": 99.76971790443294,
+      "p_at_5": 100.0
+    },
+    {
+      "round": 150,
+      "active_count": 150,
+      "historical_count": 0,
+      "archived_count": 0,
+      "forgotten_count": 0,
+      "avg_active_score": 0.8100266666666645,
+      "pcs": 99.80009995002499,
+      "p_at_5": 100.0
+    }
+  ]
+}

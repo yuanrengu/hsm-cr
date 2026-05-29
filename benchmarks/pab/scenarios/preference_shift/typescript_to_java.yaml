@@ -1,0 +1,30 @@
+name: "TypeScript to Java Preference Shift"
+category: "preference_shift"
+description: "User shifts from TypeScript to Java for backend services"
+
+sessions:
+  - "I prefer TypeScript for building backend APIs."
+  - "TypeScript's type system catches bugs early."
+  - "I use Node.js with Express for my services."
+  - "Now I prefer Java for enterprise backend development."
+  - "Java's mature ecosystem and tooling are better for large teams."
+
+ground_truth:
+  - memory_index: 0
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Direct preference contradiction: TypeScript → Java"
+
+  - memory_index: 1
+    expected_status: "active"
+    reason: "Type system appreciation applies to both languages"
+
+  - memory_index: 2
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Node.js/Express is TypeScript-specific, less relevant after Java shift"
+
+expected_conflicts:
+  - session: 3
+    conflicting_memories: [0, 2]
+    resolution: "downgrade"

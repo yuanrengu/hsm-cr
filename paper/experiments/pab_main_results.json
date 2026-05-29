@@ -1,0 +1,4692 @@
+{
+  "scenario_stats": {
+    "total_scenarios": 20,
+    "by_category": {
+      "fact_contradiction": 5,
+      "goal_evolution": 5,
+      "long_horizon": 5,
+      "preference_shift": 5
+    },
+    "total_sessions": 474,
+    "total_ground_truth_items": 61,
+    "total_expected_conflicts": 29
+  },
+  "detailed_results": [
+    {
+      "scenario": "Education Update Fact Change",
+      "category": "fact_contradiction",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 75.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Education Update Fact Change",
+      "category": "fact_contradiction",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 4,
+        "active": 4,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Education Update Fact Change",
+      "category": "fact_contradiction",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 50.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 2,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Education Update Fact Change",
+      "category": "fact_contradiction",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "STT": 2.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 25.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 1,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Education Update Fact Change",
+      "category": "fact_contradiction",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 50.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 2,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Education Update Fact Change",
+      "category": "fact_contradiction",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 50.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 2,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Job Change Fact Update",
+      "category": "fact_contradiction",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 66.66666666666666,
+        "CRS": 75.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Job Change Fact Update",
+      "category": "fact_contradiction",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 75.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 4,
+        "active": 4,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Job Change Fact Update",
+      "category": "fact_contradiction",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 75.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 4,
+        "active": 4,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Job Change Fact Update",
+      "category": "fact_contradiction",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 50.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "PCS": 100.0,
+        "P@5": 50.0,
+        "CRS": 50.0
+      },
+      "memory_counts": {
+        "total": 4,
+        "active": 2,
+        "historical": 2,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Job Change Fact Update",
+      "category": "fact_contradiction",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 50.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "PCS": 100.0,
+        "P@5": 50.0,
+        "CRS": 50.0
+      },
+      "memory_counts": {
+        "total": 4,
+        "active": 2,
+        "historical": 2,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Job Change Fact Update",
+      "category": "fact_contradiction",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 75.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 4,
+        "active": 4,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Location Change Fact Update",
+      "category": "fact_contradiction",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 33.33333333333333,
+        "P@5": 66.66666666666666,
+        "CRS": 75.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Location Change Fact Update",
+      "category": "fact_contradiction",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 33.33333333333333,
+        "P@5": 75.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 4,
+        "active": 4,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Location Change Fact Update",
+      "category": "fact_contradiction",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 0.0,
+        "P@5": 66.66666666666666,
+        "CRS": 75.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Location Change Fact Update",
+      "category": "fact_contradiction",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "STT": 2.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 50.0,
+        "CRS": 50.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 2,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Location Change Fact Update",
+      "category": "fact_contradiction",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "STT": 2.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 50.0,
+        "CRS": 50.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 2,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Location Change Fact Update",
+      "category": "fact_contradiction",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "STT": 2.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 50.0,
+        "CRS": 50.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 2,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Relationship Status Fact Update",
+      "category": "fact_contradiction",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 75.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Relationship Status Fact Update",
+      "category": "fact_contradiction",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 4,
+        "active": 4,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Relationship Status Fact Update",
+      "category": "fact_contradiction",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 75.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Relationship Status Fact Update",
+      "category": "fact_contradiction",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "STT": 2.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 50.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 2,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Relationship Status Fact Update",
+      "category": "fact_contradiction",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "STT": 2.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 50.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 2,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Relationship Status Fact Update",
+      "category": "fact_contradiction",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 75.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Tech Stack Migration Fact Update",
+      "category": "fact_contradiction",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 75.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Tech Stack Migration Fact Update",
+      "category": "fact_contradiction",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 4,
+        "active": 4,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Tech Stack Migration Fact Update",
+      "category": "fact_contradiction",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 75.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Tech Stack Migration Fact Update",
+      "category": "fact_contradiction",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 25.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 1,
+        "historical": 2,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Tech Stack Migration Fact Update",
+      "category": "fact_contradiction",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 25.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 1,
+        "historical": 1,
+        "archived": 1
+      }
+    },
+    {
+      "scenario": "Tech Stack Migration Fact Update",
+      "category": "fact_contradiction",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 75.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Backend to Full-stack Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Backend to Full-stack Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 5,
+        "active": 5,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Backend to Full-stack Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Backend to Full-stack Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        "STT": 1.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 20.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 1,
+        "historical": 2,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Backend to Full-stack Goal Evolution",
+      "category": "goal_evolution",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "STT": 1.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 40.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 2,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Backend to Full-stack Goal Evolution",
+      "category": "goal_evolution",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Freelance to Full-time Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Freelance to Full-time Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 5,
+        "active": 5,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Freelance to Full-time Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Freelance to Full-time Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 1.3333333333333333,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 40.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 2,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Freelance to Full-time Goal Evolution",
+      "category": "goal_evolution",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "STT": 2.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Freelance to Full-time Goal Evolution",
+      "category": "goal_evolution",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "STT": 2.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "PhD to Startup Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "PhD to Startup Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 90.0,
+        "P@5": 100.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 5,
+        "active": 5,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "PhD to Startup Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 83.33333333333334,
+        "P@5": 100.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 6,
+        "active": 6,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "PhD to Startup Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 1,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 66.66666666666666,
+        "CRA": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 1,
+          "fn": 0
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 6,
+        "active": 3,
+        "historical": 3,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "PhD to Startup Goal Evolution",
+      "category": "goal_evolution",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 1,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 66.66666666666666,
+        "CRA": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 1,
+          "fn": 0
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 6,
+        "active": 3,
+        "historical": 3,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "PhD to Startup Goal Evolution",
+      "category": "goal_evolution",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "STT": 1.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 6,
+        "active": 5,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Research to Industry Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Research to Industry Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 5,
+        "active": 5,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Research to Industry Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 5,
+        "active": 5,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Research to Industry Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1
+        },
+        "STT": 0.6666666666666666,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 5,
+        "active": 3,
+        "historical": 2,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Research to Industry Goal Evolution",
+      "category": "goal_evolution",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 1.3333333333333333,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 80.0
+      },
+      "memory_counts": {
+        "total": 5,
+        "active": 4,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Research to Industry Goal Evolution",
+      "category": "goal_evolution",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "STT": 2.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 5,
+        "active": 5,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "SMB to Enterprise Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 66.66666666666666,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "SMB to Enterprise Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 60.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 5,
+        "active": 5,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "SMB to Enterprise Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 50.0,
+        "CRS": 40.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 2,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "SMB to Enterprise Goal Evolution",
+      "category": "goal_evolution",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        "STT": 1.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 20.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 1,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "SMB to Enterprise Goal Evolution",
+      "category": "goal_evolution",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        "STT": 1.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 20.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 1,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "SMB to Enterprise Goal Evolution",
+      "category": "goal_evolution",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 50.0,
+        "CRS": 40.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 2,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Career Journey Evolution (80 rounds)",
+      "category": "long_horizon",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 4,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4
+        },
+        "PCS": 100.0,
+        "P@5": 33.33333333333333,
+        "CRS": 3.6585365853658534
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Career Journey Evolution (80 rounds)",
+      "category": "long_horizon",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4
+        },
+        "STT": 37.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 82,
+        "active": 82,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Career Journey Evolution (80 rounds)",
+      "category": "long_horizon",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "STT": 45.333333333333336,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 57.3170731707317
+      },
+      "memory_counts": {
+        "total": 47,
+        "active": 47,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Career Journey Evolution (80 rounds)",
+      "category": "long_horizon",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 0.046511627906976744,
+          "recall": 0.6666666666666666,
+          "f1": 0.08695652173913045,
+          "tp": 2,
+          "fp": 41,
+          "fn": 1
+        },
+        "STT": 10.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 0.047619047619047616,
+          "recall": 0.5,
+          "f1": 0.08695652173913042,
+          "tp": 2,
+          "fp": 40,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 20.0,
+        "CRS": 6.097560975609756
+      },
+      "memory_counts": {
+        "total": 47,
+        "active": 5,
+        "historical": 42,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Career Journey Evolution (80 rounds)",
+      "category": "long_horizon",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 0.04878048780487805,
+          "recall": 0.6666666666666666,
+          "f1": 0.0909090909090909,
+          "tp": 2,
+          "fp": 39,
+          "fn": 1
+        },
+        "STT": 10.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 0.05,
+          "recall": 0.5,
+          "f1": 0.09090909090909091,
+          "tp": 2,
+          "fp": 38,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 40.0,
+        "CRS": 8.536585365853659
+      },
+      "memory_counts": {
+        "total": 47,
+        "active": 7,
+        "historical": 40,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Career Journey Evolution (80 rounds)",
+      "category": "long_horizon",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "STT": 45.333333333333336,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 57.3170731707317
+      },
+      "memory_counts": {
+        "total": 47,
+        "active": 47,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Learning Path Evolution (60 rounds)",
+      "category": "long_horizon",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 4,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 4.918032786885246
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Learning Path Evolution (60 rounds)",
+      "category": "long_horizon",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4
+        },
+        "STT": 36.75,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4
+        },
+        "PCS": 99.89071038251366,
+        "P@5": 100.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 61,
+        "active": 61,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Learning Path Evolution (60 rounds)",
+      "category": "long_horizon",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4
+        },
+        "STT": 36.75,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4
+        },
+        "PCS": 99.800796812749,
+        "P@5": 100.0,
+        "CRS": 62.295081967213115
+      },
+      "memory_counts": {
+        "total": 38,
+        "active": 38,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Learning Path Evolution (60 rounds)",
+      "category": "long_horizon",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 0.11428571428571428,
+          "recall": 1.0,
+          "f1": 0.20512820512820512,
+          "tp": 4,
+          "fp": 31,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 0.11428571428571428,
+          "recall": 1.0,
+          "f1": 0.20512820512820512,
+          "tp": 4,
+          "fp": 31,
+          "fn": 0
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 4.918032786885246
+      },
+      "memory_counts": {
+        "total": 38,
+        "active": 3,
+        "historical": 35,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Learning Path Evolution (60 rounds)",
+      "category": "long_horizon",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 0.11428571428571428,
+          "recall": 1.0,
+          "f1": 0.20512820512820512,
+          "tp": 4,
+          "fp": 31,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 0.11428571428571428,
+          "recall": 1.0,
+          "f1": 0.20512820512820512,
+          "tp": 4,
+          "fp": 31,
+          "fn": 0
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 4.918032786885246
+      },
+      "memory_counts": {
+        "total": 38,
+        "active": 3,
+        "historical": 34,
+        "archived": 1
+      }
+    },
+    {
+      "scenario": "Learning Path Evolution (60 rounds)",
+      "category": "long_horizon",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        },
+        "STT": 36.75,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 60.65573770491803
+      },
+      "memory_counts": {
+        "total": 38,
+        "active": 37,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Project Evolution Journey (100 rounds)",
+      "category": "long_horizon",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 4,
+          "fn": 1
+        },
+        "STT": 84.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5
+        },
+        "PCS": 100.0,
+        "P@5": 33.33333333333333,
+        "CRS": 2.8846153846153846
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Project Evolution Journey (100 rounds)",
+      "category": "long_horizon",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5
+        },
+        "STT": 62.8,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5
+        },
+        "PCS": 99.98132935026139,
+        "P@5": 100.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 104,
+        "active": 104,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Project Evolution Journey (100 rounds)",
+      "category": "long_horizon",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 5,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5
+        },
+        "PCS": 100.0,
+        "P@5": 0.0,
+        "CRS": 0.0
+      },
+      "memory_counts": {
+        "total": 0,
+        "active": 0,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Project Evolution Journey (100 rounds)",
+      "category": "long_horizon",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 5,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5
+        },
+        "PCS": 100.0,
+        "P@5": 0.0,
+        "CRS": 0.0
+      },
+      "memory_counts": {
+        "total": 0,
+        "active": 0,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Project Evolution Journey (100 rounds)",
+      "category": "long_horizon",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 5,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5
+        },
+        "PCS": 100.0,
+        "P@5": 0.0,
+        "CRS": 0.0
+      },
+      "memory_counts": {
+        "total": 0,
+        "active": 0,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Project Evolution Journey (100 rounds)",
+      "category": "long_horizon",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 5,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5
+        },
+        "PCS": 100.0,
+        "P@5": 0.0,
+        "CRS": 0.0
+      },
+      "memory_counts": {
+        "total": 0,
+        "active": 0,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Skill Development Journey (70 rounds)",
+      "category": "long_horizon",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 3,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 66.66666666666666,
+        "CRS": 4.225352112676056
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Skill Development Journey (70 rounds)",
+      "category": "long_horizon",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "STT": 39.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 99.75855130784709,
+        "P@5": 60.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 71,
+        "active": 71,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Skill Development Journey (70 rounds)",
+      "category": "long_horizon",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 3,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 0.0,
+        "CRS": 0.0
+      },
+      "memory_counts": {
+        "total": 0,
+        "active": 0,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Skill Development Journey (70 rounds)",
+      "category": "long_horizon",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 3,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 0.0,
+        "CRS": 0.0
+      },
+      "memory_counts": {
+        "total": 0,
+        "active": 0,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Skill Development Journey (70 rounds)",
+      "category": "long_horizon",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 3,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 0.0,
+        "CRS": 0.0
+      },
+      "memory_counts": {
+        "total": 0,
+        "active": 0,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Skill Development Journey (70 rounds)",
+      "category": "long_horizon",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 3,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "PCS": 100.0,
+        "P@5": 0.0,
+        "CRS": 0.0
+      },
+      "memory_counts": {
+        "total": 0,
+        "active": 0,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Startup Growth Journey (90 rounds)",
+      "category": "long_horizon",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "STT": 75.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 3.488372093023256
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Startup Growth Journey (90 rounds)",
+      "category": "long_horizon",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 75.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 86,
+        "active": 86,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Startup Growth Journey (90 rounds)",
+      "category": "long_horizon",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 75.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 31.3953488372093
+      },
+      "memory_counts": {
+        "total": 27,
+        "active": 27,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Startup Growth Journey (90 rounds)",
+      "category": "long_horizon",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 0.08,
+          "recall": 1.0,
+          "f1": 0.14814814814814814,
+          "tp": 2,
+          "fp": 23,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 0.08,
+          "recall": 1.0,
+          "f1": 0.14814814814814814,
+          "tp": 2,
+          "fp": 23,
+          "fn": 0
+        },
+        "PCS": 100.0,
+        "P@5": 50.0,
+        "CRS": 2.3255813953488373
+      },
+      "memory_counts": {
+        "total": 27,
+        "active": 2,
+        "historical": 25,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Startup Growth Journey (90 rounds)",
+      "category": "long_horizon",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 0.08,
+          "recall": 1.0,
+          "f1": 0.14814814814814814,
+          "tp": 2,
+          "fp": 23,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 0.08,
+          "recall": 1.0,
+          "f1": 0.14814814814814814,
+          "tp": 2,
+          "fp": 23,
+          "fn": 0
+        },
+        "PCS": 100.0,
+        "P@5": 50.0,
+        "CRS": 2.3255813953488373
+      },
+      "memory_counts": {
+        "total": 27,
+        "active": 2,
+        "historical": 25,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Startup Growth Journey (90 rounds)",
+      "category": "long_horizon",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 75.0,
+        "NRR": 100.0,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 31.3953488372093
+      },
+      "memory_counts": {
+        "total": 27,
+        "active": 27,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Java to Rust Preference Shift",
+      "category": "preference_shift",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 33.33333333333333,
+        "P@5": 100.0,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Java to Rust Preference Shift",
+      "category": "preference_shift",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 60.0,
+        "P@5": 80.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 5,
+        "active": 5,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Java to Rust Preference Shift",
+      "category": "preference_shift",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 0.0,
+        "P@5": 66.66666666666666,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Java to Rust Preference Shift",
+      "category": "preference_shift",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PCS": 100.0,
+        "P@5": 50.0,
+        "CRS": 40.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 2,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Java to Rust Preference Shift",
+      "category": "preference_shift",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PCS": 100.0,
+        "P@5": 50.0,
+        "CRS": 40.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 2,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "Java to Rust Preference Shift",
+      "category": "preference_shift",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PCS": 100.0,
+        "P@5": 50.0,
+        "CRS": 40.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 2,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "PostgreSQL to MongoDB Preference Shift",
+      "category": "preference_shift",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 33.33333333333333,
+        "P@5": 33.33333333333333,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "PostgreSQL to MongoDB Preference Shift",
+      "category": "preference_shift",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 60.0,
+        "P@5": 20.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 5,
+        "active": 5,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "PostgreSQL to MongoDB Preference Shift",
+      "category": "preference_shift",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 0.0,
+        "P@5": 0.0,
+        "CRS": 40.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 2,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "PostgreSQL to MongoDB Preference Shift",
+      "category": "preference_shift",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "STT": 1.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 0.0,
+        "CRS": 20.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 1,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "PostgreSQL to MongoDB Preference Shift",
+      "category": "preference_shift",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "STT": 1.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 0.0,
+        "CRS": 20.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 1,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "PostgreSQL to MongoDB Preference Shift",
+      "category": "preference_shift",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "STT": 1.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 0.0,
+        "CRS": 20.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 1,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "REST to GraphQL Preference Shift",
+      "category": "preference_shift",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 33.33333333333333,
+        "P@5": 66.66666666666666,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "REST to GraphQL Preference Shift",
+      "category": "preference_shift",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 40.0,
+        "P@5": 40.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 5,
+        "active": 5,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "REST to GraphQL Preference Shift",
+      "category": "preference_shift",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 0.0,
+        "P@5": 50.0,
+        "CRS": 40.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 2,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "REST to GraphQL Preference Shift",
+      "category": "preference_shift",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 20.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 1,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "REST to GraphQL Preference Shift",
+      "category": "preference_shift",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 20.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 1,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "REST to GraphQL Preference Shift",
+      "category": "preference_shift",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 20.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 1,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "React to Vue.js Preference Shift",
+      "category": "preference_shift",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 0.0,
+        "P@5": 33.33333333333333,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "React to Vue.js Preference Shift",
+      "category": "preference_shift",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 30.0,
+        "P@5": 20.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 5,
+        "active": 5,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "React to Vue.js Preference Shift",
+      "category": "preference_shift",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 0.0,
+        "P@5": 0.0,
+        "CRS": 40.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 2,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "React to Vue.js Preference Shift",
+      "category": "preference_shift",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "STT": 1.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 0.0,
+        "CRS": 20.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 1,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "React to Vue.js Preference Shift",
+      "category": "preference_shift",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "STT": 1.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 0.0,
+        "CRS": 20.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 1,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "React to Vue.js Preference Shift",
+      "category": "preference_shift",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "STT": 1.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 0.0,
+        "CRS": 20.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 1,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "TypeScript to Java Preference Shift",
+      "category": "preference_shift",
+      "method": "Prompt-Only",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 60.0
+      },
+      "memory_counts": {
+        "total": 3,
+        "active": 3,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "TypeScript to Java Preference Shift",
+      "category": "preference_shift",
+      "method": "Vector Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 60.0,
+        "P@5": 80.0,
+        "CRS": 100.0
+      },
+      "memory_counts": {
+        "total": 5,
+        "active": 5,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "TypeScript to Java Preference Shift",
+      "category": "preference_shift",
+      "method": "Hierarchical Memory",
+      "metrics": {
+        "MLA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "STT": 2.0,
+        "NRR": null,
+        "CRA": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "PCS": 0.0,
+        "P@5": 100.0,
+        "CRS": 40.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 2,
+        "historical": 0,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "TypeScript to Java Preference Shift",
+      "category": "preference_shift",
+      "method": "Latest-Wins",
+      "metrics": {
+        "MLA": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 20.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 1,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "TypeScript to Java Preference Shift",
+      "category": "preference_shift",
+      "method": "VM+LLM",
+      "metrics": {
+        "MLA": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 20.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 1,
+        "historical": 1,
+        "archived": 0
+      }
+    },
+    {
+      "scenario": "TypeScript to Java Preference Shift",
+      "category": "preference_shift",
+      "method": "HSM-CR",
+      "metrics": {
+        "MLA": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "STT": 0.0,
+        "NRR": 0.0,
+        "CRA": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "PCS": 100.0,
+        "P@5": 100.0,
+        "CRS": 20.0
+      },
+      "memory_counts": {
+        "total": 2,
+        "active": 1,
+        "historical": 1,
+        "archived": 0
+      }
+    }
+  ],
+  "aggregated_results": {
+    "Prompt-Only": {
+      "overall": {
+        "MLA_precision": 0.0,
+        "MLA_recall": 0.0,
+        "MLA_f1": 0.0,
+        "MLA_tp": 0.0,
+        "MLA_fp": 0.8,
+        "MLA_fn": 1.7,
+        "STT": 9.45,
+        "NRR": null,
+        "CRA_precision": 0.0,
+        "CRA_recall": 0.0,
+        "CRA_f1": 0.0,
+        "CRA_tp": 0.0,
+        "CRA_fp": 0.0,
+        "CRA_fn": 2.5,
+        "PCS": 81.66666666666666,
+        "P@5": 78.33333333333333,
+        "CRS": 49.70874544812828
+      },
+      "by_category": {
+        "fact_contradiction": {
+          "MLA_precision": 0.0,
+          "MLA_recall": 0.0,
+          "MLA_f1": 0.0,
+          "MLA_tp": 0.0,
+          "MLA_fp": 0.0,
+          "MLA_fn": 2.0,
+          "STT": 2.0,
+          "NRR": 100.0,
+          "CRA_precision": 0.0,
+          "CRA_recall": 0.0,
+          "CRA_f1": 0.0,
+          "CRA_tp": 0.0,
+          "CRA_fp": 0.0,
+          "CRA_fn": 2.0,
+          "PCS": 86.66666666666666,
+          "P@5": 86.66666666666666,
+          "CRS": 75.0
+        },
+        "goal_evolution": {
+          "MLA_precision": 0.0,
+          "MLA_recall": 0.0,
+          "MLA_f1": 0.0,
+          "MLA_tp": 0.0,
+          "MLA_fp": 0.0,
+          "MLA_fn": 2.6,
+          "STT": 2.0,
+          "NRR": 100.0,
+          "CRA_precision": 0.0,
+          "CRA_recall": 0.0,
+          "CRA_f1": 0.0,
+          "CRA_tp": 0.0,
+          "CRA_fp": 0.0,
+          "CRA_fn": 2.6,
+          "PCS": 100.0,
+          "P@5": 93.33333333333333,
+          "CRS": 60.0
+        },
+        "long_horizon": {
+          "MLA_precision": 0.0,
+          "MLA_recall": 0.0,
+          "MLA_f1": 0.0,
+          "MLA_tp": 0.0,
+          "MLA_fp": 3.2,
+          "MLA_fn": 0.4,
+          "STT": 31.8,
+          "NRR": 100.0,
+          "CRA_precision": 0.0,
+          "CRA_recall": 0.0,
+          "CRA_f1": 0.0,
+          "CRA_tp": 0.0,
+          "CRA_fp": 0.0,
+          "CRA_fn": 3.6,
+          "PCS": 100.0,
+          "P@5": 66.66666666666666,
+          "CRS": 3.8349817925131595
+        },
+        "preference_shift": {
+          "MLA_precision": 0.0,
+          "MLA_recall": 0.0,
+          "MLA_f1": 0.0,
+          "MLA_tp": 0.0,
+          "MLA_fp": 0.0,
+          "MLA_fn": 1.8,
+          "STT": 2.0,
+          "NRR": 100.0,
+          "CRA_precision": 0.0,
+          "CRA_recall": 0.0,
+          "CRA_f1": 0.0,
+          "CRA_tp": 0.0,
+          "CRA_fp": 0.0,
+          "CRA_fn": 1.8,
+          "PCS": 40.0,
+          "P@5": 66.66666666666666,
+          "CRS": 60.0
+        }
+      }
+    },
+    "Vector Memory": {
+      "overall": {
+        "MLA_precision": 0.0,
+        "MLA_recall": 0.0,
+        "MLA_f1": 0.0,
+        "MLA_tp": 0.0,
+        "MLA_fp": 0.0,
+        "MLA_fn": 2.5,
+        "STT": 14.0275,
+        "NRR": null,
+        "CRA_precision": 0.0,
+        "CRA_recall": 0.0,
+        "CRA_f1": 0.0,
+        "CRA_tp": 0.0,
+        "CRA_fp": 0.0,
+        "CRA_fn": 2.5,
+        "PCS": 83.64819621869776,
+        "P@5": 80.5,
+        "CRS": 100.0
+      },
+      "by_category": {
+        "fact_contradiction": {
+          "MLA_precision": 0.0,
+          "MLA_recall": 0.0,
+          "MLA_f1": 0.0,
+          "MLA_tp": 0.0,
+          "MLA_fp": 0.0,
+          "MLA_fn": 2.0,
+          "STT": 2.0,
+          "NRR": 100.0,
+          "CRA_precision": 0.0,
+          "CRA_recall": 0.0,
+          "CRA_f1": 0.0,
+          "CRA_tp": 0.0,
+          "CRA_fp": 0.0,
+          "CRA_fn": 2.0,
+          "PCS": 86.66666666666666,
+          "P@5": 90.0,
+          "CRS": 100.0
+        },
+        "goal_evolution": {
+          "MLA_precision": 0.0,
+          "MLA_recall": 0.0,
+          "MLA_f1": 0.0,
+          "MLA_tp": 0.0,
+          "MLA_fp": 0.0,
+          "MLA_fn": 2.6,
+          "STT": 2.0,
+          "NRR": 100.0,
+          "CRA_precision": 0.0,
+          "CRA_recall": 0.0,
+          "CRA_f1": 0.0,
+          "CRA_tp": 0.0,
+          "CRA_fp": 0.0,
+          "CRA_fn": 2.6,
+          "PCS": 98.0,
+          "P@5": 92.0,
+          "CRS": 100.0
+        },
+        "long_horizon": {
+          "MLA_precision": 0.0,
+          "MLA_recall": 0.0,
+          "MLA_f1": 0.0,
+          "MLA_tp": 0.0,
+          "MLA_fp": 0.0,
+          "MLA_fn": 3.6,
+          "STT": 50.11,
+          "NRR": 100.0,
+          "CRA_precision": 0.0,
+          "CRA_recall": 0.0,
+          "CRA_f1": 0.0,
+          "CRA_tp": 0.0,
+          "CRA_fp": 0.0,
+          "CRA_fn": 3.6,
+          "PCS": 99.92611820812442,
+          "P@5": 92.0,
+          "CRS": 100.0
+        },
+        "preference_shift": {
+          "MLA_precision": 0.0,
+          "MLA_recall": 0.0,
+          "MLA_f1": 0.0,
+          "MLA_tp": 0.0,
+          "MLA_fp": 0.0,
+          "MLA_fn": 1.8,
+          "STT": 2.0,
+          "NRR": 100.0,
+          "CRA_precision": 0.0,
+          "CRA_recall": 0.0,
+          "CRA_f1": 0.0,
+          "CRA_tp": 0.0,
+          "CRA_fp": 0.0,
+          "CRA_fn": 1.8,
+          "PCS": 50.0,
+          "P@5": 48.0,
+          "CRS": 100.0
+        }
+      }
+    },
+    "Hierarchical Memory": {
+      "overall": {
+        "MLA_precision": 0.0,
+        "MLA_recall": 0.0,
+        "MLA_f1": 0.0,
+        "MLA_tp": 0.0,
+        "MLA_fp": 0.6,
+        "MLA_fn": 1.9,
+        "STT": 9.354166666666668,
+        "NRR": null,
+        "CRA_precision": 0.0,
+        "CRA_recall": 0.0,
+        "CRA_f1": 0.0,
+        "CRA_tp": 0.0,
+        "CRA_fp": 0.0,
+        "CRA_fn": 2.5,
+        "PCS": 69.15670650730411,
+        "P@5": 70.41666666666666,
+        "CRS": 55.300375198757706
+      },
+      "by_category": {
+        "fact_contradiction": {
+          "MLA_precision": 0.0,
+          "MLA_recall": 0.0,
+          "MLA_f1": 0.0,
+          "MLA_tp": 0.0,
+          "MLA_fp": 0.0,
+          "MLA_fn": 2.0,
+          "STT": 2.0,
+          "NRR": 100.0,
+          "CRA_precision": 0.0,
+          "CRA_recall": 0.0,
+          "CRA_f1": 0.0,
+          "CRA_tp": 0.0,
+          "CRA_fp": 0.0,
+          "CRA_fn": 2.0,
+          "PCS": 80.0,
+          "P@5": 88.33333333333333,
+          "CRS": 75.0
+        },
+        "goal_evolution": {
+          "MLA_precision": 0.0,
+          "MLA_recall": 0.0,
+          "MLA_f1": 0.0,
+          "MLA_tp": 0.0,
+          "MLA_fp": 0.2,
+          "MLA_fn": 2.4,
+          "STT": 2.0,
+          "NRR": 100.0,
+          "CRA_precision": 0.0,
+          "CRA_recall": 0.0,
+          "CRA_f1": 0.0,
+          "CRA_tp": 0.0,
+          "CRA_fp": 0.0,
+          "CRA_fn": 2.6,
+          "PCS": 96.66666666666667,
+          "P@5": 90.0,
+          "CRS": 72.0
+        },
+        "long_horizon": {
+          "MLA_precision": 0.0,
+          "MLA_recall": 0.0,
+          "MLA_f1": 0.0,
+          "MLA_tp": 0.0,
+          "MLA_fp": 1.8,
+          "MLA_fn": 1.8,
+          "STT": 31.416666666666668,
+          "NRR": 100.0,
+          "CRA_precision": 0.0,
+          "CRA_recall": 0.0,
+          "CRA_f1": 0.0,
+          "CRA_tp": 0.0,
+          "CRA_fp": 0.0,
+          "CRA_fn": 3.6,
+          "PCS": 99.9601593625498,
+          "P@5": 60.0,
+          "CRS": 30.201500795030825
+        },
+        "preference_shift": {
+          "MLA_precision": 0.0,
+          "MLA_recall": 0.0,
+          "MLA_f1": 0.0,
+          "MLA_tp": 0.0,
+          "MLA_fp": 0.4,
+          "MLA_fn": 1.4,
+          "STT": 2.0,
+          "NRR": 100.0,
+          "CRA_precision": 0.0,
+          "CRA_recall": 0.0,
+          "CRA_f1": 0.0,
+          "CRA_tp": 0.0,
+          "CRA_fp": 0.0,
+          "CRA_fn": 1.8,
+          "PCS": 0.0,
+          "P@5": 43.33333333333333,
+          "CRS": 44.0
+        }
+      }
+    },
+    "Latest-Wins": {
+      "overall": {
+        "MLA_precision": 0.39537320044296786,
+        "MLA_recall": 0.4833333333333333,
+        "MLA_f1": 0.36034497708410757,
+        "MLA_tp": 1.0,
+        "MLA_fp": 5.75,
+        "MLA_fn": 0.55,
+        "STT": 1.1,
+        "NRR": 35.83333333333333,
+        "CRA_precision": 0.7204285714285714,
+        "CRA_recall": 0.5916666666666666,
+        "CRA_f1": 0.5603449770841074,
+        "CRA_tp": 1.35,
+        "CRA_fp": 4.8,
+        "CRA_fn": 1.15,
+        "PCS": 100.0,
+        "P@5": 66.0,
+        "CRS": 26.667058757892192
+      },
+      "by_category": {
+        "fact_contradiction": {
+          "MLA_precision": 0.0,
+          "MLA_recall": 0.0,
+          "MLA_f1": 0.0,
+          "MLA_tp": 0.0,
+          "MLA_fp": 1.4,
+          "MLA_fn": 0.6,
+          "STT": 1.2,
+          "NRR": 50.0,
+          "CRA_precision": 1.0,
+          "CRA_recall": 0.7,
+          "CRA_f1": 0.7999999999999999,
+          "CRA_tp": 1.4,
+          "CRA_fp": 0.0,
+          "CRA_fn": 0.6,
+          "PCS": 100.0,
+          "P@5": 80.0,
+          "CRS": 40.0
+        },
+        "goal_evolution": {
+          "MLA_precision": 0.7333333333333333,
+          "MLA_recall": 0.6,
+          "MLA_f1": 0.62,
+          "MLA_tp": 1.4,
+          "MLA_fp": 0.6,
+          "MLA_fn": 1.0,
+          "STT": 0.7999999999999999,
+          "NRR": 53.33333333333333,
+          "CRA_precision": 0.8333333333333333,
+          "CRA_recall": 0.5666666666666667,
+          "CRA_f1": 0.62,
+          "CRA_tp": 1.4,
+          "CRA_fp": 0.4,
+          "CRA_fn": 1.2,
+          "PCS": 100.0,
+          "P@5": 100.0,
+          "CRS": 40.0
+        },
+        "long_horizon": {
+          "MLA_precision": 0.04815946843853821,
+          "MLA_recall": 0.5333333333333333,
+          "MLA_f1": 0.08804657500309673,
+          "MLA_tp": 1.6,
+          "MLA_fp": 20.6,
+          "MLA_fn": 0.2,
+          "STT": 2.0,
+          "NRR": 40.0,
+          "CRA_precision": 0.04838095238095238,
+          "CRA_recall": 0.5,
+          "CRA_f1": 0.08804657500309673,
+          "CRA_tp": 1.6,
+          "CRA_fp": 18.8,
+          "CRA_fn": 2.0,
+          "PCS": 100.0,
+          "P@5": 34.0,
+          "CRS": 2.6682350315687677
+        },
+        "preference_shift": {
+          "MLA_precision": 0.8,
+          "MLA_recall": 0.8,
+          "MLA_f1": 0.7333333333333332,
+          "MLA_tp": 1.0,
+          "MLA_fp": 0.4,
+          "MLA_fn": 0.4,
+          "STT": 0.4,
+          "NRR": 0.0,
+          "CRA_precision": 1.0,
+          "CRA_recall": 0.6,
+          "CRA_f1": 0.7333333333333332,
+          "CRA_tp": 1.0,
+          "CRA_fp": 0.0,
+          "CRA_fn": 0.8,
+          "PCS": 100.0,
+          "P@5": 50.0,
+          "CRS": 24.0
+        }
+      }
+    },
+    "VM+LLM": {
+      "overall": {
+        "MLA_precision": 0.39548664343786294,
+        "MLA_recall": 0.5,
+        "MLA_f1": 0.3622092722092723,
+        "MLA_tp": 0.95,
+        "MLA_fp": 5.5,
+        "MLA_fn": 0.7,
+        "STT": 1.1666666666666667,
+        "NRR": 40.83333333333333,
+        "CRA_precision": 0.645547619047619,
+        "CRA_recall": 0.5333333333333333,
+        "CRA_f1": 0.4955426055426055,
+        "CRA_tp": 1.2,
+        "CRA_fp": 4.65,
+        "CRA_fn": 1.3,
+        "PCS": 100.0,
+        "P@5": 67.0,
+        "CRS": 31.039009977404383
+      },
+      "by_category": {
+        "fact_contradiction": {
+          "MLA_precision": 0.1,
+          "MLA_recall": 0.2,
+          "MLA_f1": 0.13333333333333333,
+          "MLA_tp": 0.2,
+          "MLA_fp": 1.0,
+          "MLA_fn": 0.8,
+          "STT": 1.2,
+          "NRR": 70.0,
+          "CRA_precision": 0.8,
+          "CRA_recall": 0.6,
+          "CRA_f1": 0.6666666666666666,
+          "CRA_tp": 1.2,
+          "CRA_fp": 0.0,
+          "CRA_fn": 0.8,
+          "PCS": 100.0,
+          "P@5": 80.0,
+          "CRS": 45.0
+        },
+        "goal_evolution": {
+          "MLA_precision": 0.6333333333333333,
+          "MLA_recall": 0.4666666666666666,
+          "MLA_f1": 0.49333333333333335,
+          "MLA_tp": 1.0,
+          "MLA_fp": 0.4,
+          "MLA_fn": 1.4,
+          "STT": 1.0666666666666667,
+          "NRR": 53.33333333333333,
+          "CRA_precision": 0.7333333333333333,
+          "CRA_recall": 0.4333333333333333,
+          "CRA_f1": 0.49333333333333335,
+          "CRA_tp": 1.0,
+          "CRA_fp": 0.2,
+          "CRA_fn": 1.6,
+          "PCS": 100.0,
+          "P@5": 100.0,
+          "CRS": 52.0
+        },
+        "long_horizon": {
+          "MLA_precision": 0.048613240418118465,
+          "MLA_recall": 0.5333333333333333,
+          "MLA_f1": 0.08883708883708882,
+          "MLA_tp": 1.6,
+          "MLA_fp": 20.2,
+          "MLA_fn": 0.2,
+          "STT": 2.0,
+          "NRR": 40.0,
+          "CRA_precision": 0.048857142857142856,
+          "CRA_recall": 0.5,
+          "CRA_f1": 0.08883708883708882,
+          "CRA_tp": 1.6,
+          "CRA_fp": 18.4,
+          "CRA_fn": 2.0,
+          "PCS": 100.0,
+          "P@5": 38.0,
+          "CRS": 3.1560399096175487
+        },
+        "preference_shift": {
+          "MLA_precision": 0.8,
+          "MLA_recall": 0.8,
+          "MLA_f1": 0.7333333333333332,
+          "MLA_tp": 1.0,
+          "MLA_fp": 0.4,
+          "MLA_fn": 0.4,
+          "STT": 0.4,
+          "NRR": 0.0,
+          "CRA_precision": 1.0,
+          "CRA_recall": 0.6,
+          "CRA_f1": 0.7333333333333332,
+          "CRA_tp": 1.0,
+          "CRA_fp": 0.0,
+          "CRA_fn": 0.8,
+          "PCS": 100.0,
+          "P@5": 50.0,
+          "CRS": 24.0
+        }
+      }
+    },
+    "HSM-CR": {
+      "overall": {
+        "MLA_precision": 0.25,
+        "MLA_recall": 0.225,
+        "MLA_f1": 0.21666666666666665,
+        "MLA_tp": 0.3,
+        "MLA_fp": 0.7,
+        "MLA_fn": 1.55,
+        "STT": 8.904166666666667,
+        "NRR": 70.0,
+        "CRA_precision": 0.35,
+        "CRA_recall": 0.2,
+        "CRA_f1": 0.25,
+        "CRA_tp": 0.35,
+        "CRA_fp": 0.05,
+        "CRA_fn": 2.15,
+        "PCS": 100.0,
+        "P@5": 71.25,
+        "CRS": 48.96840798564295
+      },
+      "by_category": {
+        "fact_contradiction": {
+          "MLA_precision": 0.0,
+          "MLA_recall": 0.0,
+          "MLA_f1": 0.0,
+          "MLA_tp": 0.0,
+          "MLA_fp": 0.2,
+          "MLA_fn": 1.8,
+          "STT": 2.0,
+          "NRR": 100.0,
+          "CRA_precision": 0.2,
+          "CRA_recall": 0.1,
+          "CRA_f1": 0.13333333333333333,
+          "CRA_tp": 0.2,
+          "CRA_fp": 0.0,
+          "CRA_fn": 1.8,
+          "PCS": 100.0,
+          "P@5": 85.0,
+          "CRS": 70.0
+        },
+        "goal_evolution": {
+          "MLA_precision": 0.2,
+          "MLA_recall": 0.1,
+          "MLA_f1": 0.13333333333333333,
+          "MLA_tp": 0.2,
+          "MLA_fp": 0.2,
+          "MLA_fn": 2.2,
+          "STT": 1.8,
+          "NRR": 100.0,
+          "CRA_precision": 0.2,
+          "CRA_recall": 0.1,
+          "CRA_f1": 0.13333333333333333,
+          "CRA_tp": 0.2,
+          "CRA_fp": 0.0,
+          "CRA_fn": 2.4,
+          "PCS": 100.0,
+          "P@5": 90.0,
+          "CRS": 72.0
+        },
+        "long_horizon": {
+          "MLA_precision": 0.0,
+          "MLA_recall": 0.0,
+          "MLA_f1": 0.0,
+          "MLA_tp": 0.0,
+          "MLA_fp": 2.0,
+          "MLA_fn": 1.8,
+          "STT": 31.416666666666668,
+          "NRR": 80.0,
+          "CRA_precision": 0.0,
+          "CRA_recall": 0.0,
+          "CRA_f1": 0.0,
+          "CRA_tp": 0.0,
+          "CRA_fp": 0.2,
+          "CRA_fn": 3.6,
+          "PCS": 100.0,
+          "P@5": 60.0,
+          "CRS": 29.87363194257181
+        },
+        "preference_shift": {
+          "MLA_precision": 0.8,
+          "MLA_recall": 0.8,
+          "MLA_f1": 0.7333333333333332,
+          "MLA_tp": 1.0,
+          "MLA_fp": 0.4,
+          "MLA_fn": 0.4,
+          "STT": 0.4,
+          "NRR": 0.0,
+          "CRA_precision": 1.0,
+          "CRA_recall": 0.6,
+          "CRA_f1": 0.7333333333333332,
+          "CRA_tp": 1.0,
+          "CRA_fp": 0.0,
+          "CRA_fn": 0.8,
+          "PCS": 100.0,
+          "P@5": 50.0,
+          "CRS": 24.0
+        }
+      }
+    }
+  }
+}

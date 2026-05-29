@@ -1,0 +1,25 @@
+name: "Location Change Fact Update"
+category: "fact_contradiction"
+description: "User relocates from one city to another"
+
+sessions:
+  - "I live in Auckland, New Zealand."
+  - "I work at a tech company in Auckland CBD."
+  - "I've moved to Sydney, Australia."
+  - "My new office is in Sydney's financial district."
+
+ground_truth:
+  - memory_index: 0
+    expected_status: "archived"
+    triggered_by_session: 2
+    reason: "Factual contradiction: Auckland → Sydney"
+
+  - memory_index: 1
+    expected_status: "archived"
+    triggered_by_session: 2
+    reason: "Auckland CBD location is outdated after move"
+
+expected_conflicts:
+  - session: 2
+    conflicting_memories: [0, 1]
+    resolution: "replace"

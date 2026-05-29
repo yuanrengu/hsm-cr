@@ -1,0 +1,25 @@
+name: "Job Change Fact Update"
+category: "fact_contradiction"
+description: "User changes employer"
+
+sessions:
+  - "I work at Google as a software engineer."
+  - "I've been at Google for three years."
+  - "I just joined Meta as a senior engineer."
+  - "I'm excited about the new challenges at Meta."
+
+ground_truth:
+  - memory_index: 0
+    expected_status: "archived"
+    triggered_by_session: 2
+    reason: "Factual contradiction: Google → Meta"
+
+  - memory_index: 1
+    expected_status: "archived"
+    triggered_by_session: 2
+    reason: "Google tenure is outdated after job change"
+
+expected_conflicts:
+  - session: 2
+    conflicting_memories: [0, 1]
+    resolution: "replace"

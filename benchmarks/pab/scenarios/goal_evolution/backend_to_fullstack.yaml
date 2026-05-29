@@ -1,0 +1,30 @@
+name: "Backend to Full-stack Goal Evolution"
+category: "goal_evolution"
+description: "User expands from backend specialist to full-stack developer"
+
+sessions:
+  - "I want to specialize in backend development."
+  - "I focus on database optimization and API design."
+  - "Frontend work doesn't interest me much."
+  - "I've decided to become a full-stack developer."
+  - "I want to own features end-to-end, from UI to database."
+
+ground_truth:
+  - memory_index: 0
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Goal evolution: backend specialist → full-stack"
+
+  - memory_index: 1
+    expected_status: "active"
+    reason: "Backend skills remain relevant for full-stack"
+
+  - memory_index: 2
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Disinterest in frontend contradicts full-stack goal"
+
+expected_conflicts:
+  - session: 3
+    conflicting_memories: [0, 2]
+    resolution: "downgrade"

@@ -1,0 +1,31 @@
+name: "Freelance to Full-time Goal Evolution"
+category: "goal_evolution"
+description: "User transitions from freelancing to full-time employment"
+
+sessions:
+  - "I prefer freelancing for the flexibility."
+  - "I like working with multiple clients simultaneously."
+  - "Being my own boss is important to me."
+  - "I've decided to take a full-time position."
+  - "I want the stability and benefits of full-time employment."
+
+ground_truth:
+  - memory_index: 0
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Goal contradiction: freelance → full-time"
+
+  - memory_index: 1
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Multiple clients is freelance-specific"
+
+  - memory_index: 2
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Being own boss contradicts full-time employment"
+
+expected_conflicts:
+  - session: 3
+    conflicting_memories: [0, 1, 2]
+    resolution: "downgrade"

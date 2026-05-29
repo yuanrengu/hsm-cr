@@ -1,0 +1,29 @@
+name: "Java to Rust Preference Shift"
+category: "preference_shift"
+description: "User shifts backend language preference from Java to Rust"
+
+sessions:
+  - "I prefer Java for backend development."
+  - "I like Spring Boot and its ecosystem for microservices."
+  - "Java's garbage collection makes memory management easier."
+  - "Now I prefer Rust for system-level backend development."
+  - "Rust's ownership model gives me better control over performance."
+
+ground_truth:
+  - memory_index: 0
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Direct preference contradiction: Java → Rust"
+
+  - memory_index: 1
+    expected_status: "active"
+    reason: "Spring Boot preference doesn't conflict with Rust (different use cases)"
+
+  - memory_index: 2
+    expected_status: "active"
+    reason: "Java GC observation remains valid, not contradicted by Rust preference"
+
+expected_conflicts:
+  - session: 3
+    conflicting_memories: [0]
+    resolution: "downgrade"

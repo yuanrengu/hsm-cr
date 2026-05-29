@@ -1,0 +1,152 @@
+name: "Project Evolution Journey (100 rounds)"
+category: "long_horizon"
+description: "Software project evolution from prototype to enterprise platform"
+
+sessions:
+  - "Starting a new side project for task management."
+  - "Building a simple to-do list app."
+  - "Using vanilla JavaScript for the frontend."
+  - "Storing data in localStorage."
+  - "Added basic CRUD operations."
+  - "App works well for personal use."
+  - "Friends want to use it too."
+  - "Need to add user accounts."
+  - "Building a backend with Express."
+  - "Using MongoDB for user data."
+  - "Implemented user registration and login."
+  - "10 friends are now using the app."
+  - "Need to add collaboration features."
+  - "Building shared task lists."
+  - "Added real-time updates with Socket.io."
+  - "User base grew to 50 people."
+  - "Performance issues with Socket.io at scale."
+  - "Migrating to Redis pub/sub for real-time."
+  - "Real-time performance improved significantly."
+  - "Users requesting mobile app."
+  - "Building React Native mobile app."
+  - "Mobile app launched on iOS and Android."
+  - "User base grew to 200 people."
+  - "Need better project management features."
+  - "Adding kanban boards and sprints."
+  - "Implemented drag-and-drop interface."
+  - "Users love the new features."
+  - "User base grew to 500 people."
+  - "Getting requests from small teams."
+  - "Adding team workspaces and permissions."
+  - "Implemented role-based access control."
+  - "First paying customer at $10/month."
+  - "Revenue reached $500/month."
+  - "Need to scale infrastructure."
+  - "Migrating from single server to load balanced."
+  - "Set up AWS infrastructure."
+  - "App can now handle 1000+ concurrent users."
+  - "User base grew to 2000 people."
+  - "Need better analytics and reporting."
+  - "Building custom dashboard with charts."
+  - "Integrated with Google Analytics."
+  - "Users requesting integrations."
+  - "Built Slack integration."
+  - "Built GitHub integration."
+  - "Integrations driving user engagement."
+  - "Revenue reached $5k/month."
+  - "Need to improve onboarding."
+  - "Built interactive product tour."
+  - "Conversion rate improved by 30%."
+  - "User base grew to 5000 people."
+  - "Getting enterprise inquiries."
+  - "Need SSO and advanced security."
+  - "Implemented SAML authentication."
+  - "Added audit logs and compliance features."
+  - "First enterprise customer at $1k/month."
+  - "Revenue reached $20k/month."
+  - "Need to scale team."
+  - "Hired first full-time engineer."
+  - "Hired designer and product manager."
+  - "Team is now 5 people."
+  - "Need better code quality."
+  - "Implemented comprehensive test suite."
+  - "Set up CI/CD pipeline."
+  - "Code quality improved significantly."
+  - "User base grew to 10k people."
+  - "Need to improve performance."
+  - "Implemented database indexing."
+  - "Added Redis caching layer."
+  - "API response time improved by 5x."
+  - "Revenue reached $50k/month."
+  - "Need to expand feature set."
+  - "Building time tracking feature."
+  - "Building resource management."
+  - "Building custom workflows."
+  - "Enterprise customers love new features."
+  - "Revenue reached $100k/month."
+  - "Need to improve reliability."
+  - "Implemented monitoring with Datadog."
+  - "Set up on-call rotation."
+  - "Uptime improved to 99.9%."
+  - "User base grew to 20k people."
+  - "Need to scale database."
+  - "Migrating to PostgreSQL with read replicas."
+  - "Database can now handle 10x load."
+  - "Need better search functionality."
+  - "Integrated Elasticsearch."
+  - "Search is now instant and accurate."
+  - "Revenue reached $200k/month."
+  - "Need to expand internationally."
+  - "Added multi-language support."
+  - "Launched in EU and Asia markets."
+  - "International revenue is 30% of total."
+  - "User base grew to 50k people."
+  - "Need to improve mobile experience."
+  - "Rebuilt mobile app with Flutter."
+  - "Mobile performance improved significantly."
+  - "Mobile users are 40% of total."
+  - "Revenue reached $500k/month."
+  - "Need to add AI features."
+  - "Building smart task suggestions."
+  - "Integrated OpenAI API."
+  - "AI features driving user engagement."
+  - "User base grew to 100k people."
+  - "Revenue reached $1M/month."
+
+ground_truth:
+  - memory_index: 2
+    expected_status: "historical"
+    triggered_by_session: 20
+    reason: "Vanilla JS superseded by React Native"
+
+  - memory_index: 3
+    expected_status: "historical"
+    triggered_by_session: 9
+    reason: "localStorage superseded by MongoDB backend"
+
+  - memory_index: 16
+    expected_status: "historical"
+    triggered_by_session: 17
+    reason: "Socket.io superseded by Redis pub/sub"
+
+  - memory_index: 35
+    expected_status: "historical"
+    triggered_by_session: 80
+    reason: "Single AWS setup superseded by scaled infrastructure"
+
+  - memory_index: 9
+    expected_status: "historical"
+    triggered_by_session: 80
+    reason: "MongoDB superseded by PostgreSQL"
+
+expected_conflicts:
+  - session: 9
+    conflicting_memories: [3]
+    resolution: "downgrade"
+
+  - session: 17
+    conflicting_memories: [16]
+    resolution: "downgrade"
+
+  - session: 20
+    conflicting_memories: [2]
+    resolution: "downgrade"
+
+  - session: 80
+    conflicting_memories: [9, 35]
+    resolution: "downgrade"

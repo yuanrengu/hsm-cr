@@ -1,0 +1,24 @@
+flowchart TD
+    A[User / Tool Interaction] --> B[L0: Raw Interaction Logs]
+    B --> C[Symbolic Extractor]
+    C --> D[L1: Atomic Symbolic Memory]
+    D --> E[Conflict Resolution Engine]
+    E --> F[Temporal Scorer]
+    F --> G{Update Policy}
+    G -->|replace| H[Memory Store]
+    G -->|downgrade| H
+    G -->|coexist| H
+    G -->|archive| I[Historical Archive]
+
+    D --> J[L2: Episodic Memory Aggregator]
+    J --> K[L3: Persona Memory]
+
+    H --> L[Adaptive Forgetting]
+    L -->|score < threshold| I
+    L -->|score >= threshold| M[Active Memory Pool]
+
+    M --> N[Retriever]
+    K --> N
+    N --> O[Prompt Composer]
+    O --> P[LLM Agent]
+    P --> A

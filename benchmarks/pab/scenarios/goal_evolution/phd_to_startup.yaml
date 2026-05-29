@@ -1,0 +1,30 @@
+name: "PhD to Startup Goal Evolution"
+category: "goal_evolution"
+description: "User pivots from pursuing PhD to starting a company"
+
+sessions:
+  - "I'm applying for PhD programs in computer science."
+  - "I want to focus on distributed systems research."
+  - "My goal is to become a professor eventually."
+  - "I've decided to start a company instead of pursuing a PhD."
+  - "I want to build products that solve real-world problems."
+
+ground_truth:
+  - memory_index: 0
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Goal contradiction: PhD application → startup"
+
+  - memory_index: 1
+    expected_status: "active"
+    reason: "Distributed systems interest remains relevant for startup"
+
+  - memory_index: 2
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Professor goal contradicts startup path"
+
+expected_conflicts:
+  - session: 3
+    conflicting_memories: [0, 2]
+    resolution: "downgrade"

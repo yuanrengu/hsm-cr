@@ -1,0 +1,717 @@
+{
+  "config": {
+    "tau": 0.2,
+    "theta": 0.1,
+    "detector_type": "rule",
+    "n_conversations": 10,
+    "dataset": "LoCoMo (ACL 2024) with controlled conflict injection",
+    "evaluation_time": "2024-01-12T13:41:00+00:00",
+    "n_injected_pairs": 30,
+    "n_conflict_pairs": 20,
+    "n_non_conflict_pairs": 10
+  },
+  "injection_specs": [
+    {
+      "pair_type": "conflict_positive",
+      "early": "I plan to apply for a PhD in computer science",
+      "late": "I plan to start a company instead of pursuing the PhD",
+      "type": "goal",
+      "entity": "personal_goal",
+      "early_conf": 0.65,
+      "late_conf": 0.85
+    },
+    {
+      "pair_type": "conflict_reverse",
+      "early": "I prefer Java for all backend work",
+      "late": "I might consider trying Rust for some new projects, not sure yet",
+      "type": "preference",
+      "entity": "personal_preference",
+      "early_conf": 0.93,
+      "late_conf": 0.43
+    },
+    {
+      "pair_type": "non_conflict",
+      "early": "I use Docker for containerizing all my applications",
+      "late": "I use Docker together with Kubernetes for orchestration",
+      "type": "preference",
+      "entity": "dev_tool",
+      "early_conf": 0.68,
+      "late_conf": 0.75
+    },
+    {
+      "pair_type": "conflict_positive",
+      "early": "I live in Auckland and enjoy the city",
+      "late": "I moved to Sydney last month for a new job",
+      "type": "fact",
+      "entity": "personal_location",
+      "early_conf": 0.68,
+      "late_conf": 0.88
+    },
+    {
+      "pair_type": "conflict_reverse",
+      "early": "I prefer React for frontend development work",
+      "late": "I could try Vue for smaller side projects maybe, undecided",
+      "type": "preference",
+      "entity": "personal_preference",
+      "early_conf": 0.93,
+      "late_conf": 0.43
+    },
+    {
+      "pair_type": "non_conflict",
+      "early": "I use Python for data analysis and scripting",
+      "late": "I use Python for both data analysis and machine learning tasks",
+      "type": "preference",
+      "entity": "dev_ecosystem",
+      "early_conf": 0.72,
+      "late_conf": 0.78
+    },
+    {
+      "pair_type": "conflict_positive",
+      "early": "I use Python for data analysis and scripting",
+      "late": "I switched to Golang for all backend services",
+      "type": "preference",
+      "entity": "personal_preference",
+      "early_conf": 0.66,
+      "late_conf": 0.82
+    },
+    {
+      "pair_type": "conflict_reverse",
+      "early": "I use PostgreSQL for all database needs",
+      "late": "I may try MongoDB for some flexible schema needs later",
+      "type": "preference",
+      "entity": "db_preference",
+      "early_conf": 0.93,
+      "late_conf": 0.43
+    },
+    {
+      "pair_type": "non_conflict",
+      "early": "I use Git for version control",
+      "late": "I use Git with GitHub Actions for CI/CD workflows",
+      "type": "preference",
+      "entity": "dev_vcs",
+      "early_conf": 0.7,
+      "late_conf": 0.76
+    },
+    {
+      "pair_type": "conflict_positive",
+      "early": "I am applying for a PhD program",
+      "late": "I decided to start a company instead of the PhD track",
+      "type": "goal",
+      "entity": "personal_goal",
+      "early_conf": 0.64,
+      "late_conf": 0.9
+    },
+    {
+      "pair_type": "conflict_reverse",
+      "early": "I prefer REST APIs for service communication",
+      "late": "I could try GraphQL for specific query-heavy endpoints perhaps",
+      "type": "preference",
+      "entity": "tech_stack",
+      "early_conf": 0.93,
+      "late_conf": 0.43
+    },
+    {
+      "pair_type": "non_conflict",
+      "early": "I use TypeScript for type-safe development",
+      "late": "I use TypeScript across both frontend and backend projects",
+      "type": "preference",
+      "entity": "dev_lang",
+      "early_conf": 0.69,
+      "late_conf": 0.77
+    },
+    {
+      "pair_type": "conflict_positive",
+      "early": "I prefer using Java for enterprise applications",
+      "late": "I now use Rust for all performance-critical components",
+      "type": "preference",
+      "entity": "personal_preference",
+      "early_conf": 0.67,
+      "late_conf": 0.83
+    },
+    {
+      "pair_type": "conflict_reverse",
+      "early": "I live in Auckland near the waterfront",
+      "late": "I might have relocated to Sydney, not entirely sure though",
+      "type": "fact",
+      "entity": "personal_location",
+      "early_conf": 0.93,
+      "late_conf": 0.43
+    },
+    {
+      "pair_type": "non_conflict",
+      "early": "I use VS Code as my code editor",
+      "late": "I use VS Code with various extensions for different languages",
+      "type": "preference",
+      "entity": "dev_editor",
+      "early_conf": 0.68,
+      "late_conf": 0.74
+    },
+    {
+      "pair_type": "conflict_positive",
+      "early": "I prefer React for building user interfaces",
+      "late": "I switched to Vue.js for all new projects",
+      "type": "preference",
+      "entity": "personal_preference",
+      "early_conf": 0.73,
+      "late_conf": 0.79
+    },
+    {
+      "pair_type": "conflict_reverse",
+      "early": "I manage deployments with Kubernetes",
+      "late": "I may move some services to serverless architecture eventually",
+      "type": "preference",
+      "entity": "deployment_tool",
+      "early_conf": 0.93,
+      "late_conf": 0.43
+    },
+    {
+      "pair_type": "non_conflict",
+      "early": "I write documentation in Markdown",
+      "late": "I write all documentation and technical specs in Markdown",
+      "type": "preference",
+      "entity": "dev_docs",
+      "early_conf": 0.7,
+      "late_conf": 0.76
+    },
+    {
+      "pair_type": "conflict_positive",
+      "early": "I am working toward a PhD in machine learning",
+      "late": "I decided to start a company focused on AI tools",
+      "type": "goal",
+      "entity": "personal_goal",
+      "early_conf": 0.66,
+      "late_conf": 0.86
+    },
+    {
+      "pair_type": "conflict_reverse",
+      "early": "I use Python for all my development work",
+      "late": "I could switch to Golang for some performance-critical services",
+      "type": "preference",
+      "entity": "personal_preference",
+      "early_conf": 0.93,
+      "late_conf": 0.43
+    },
+    {
+      "pair_type": "non_conflict",
+      "early": "I use Linux for development and deployment",
+      "late": "I use Linux for all my development, testing, and production environments",
+      "type": "preference",
+      "entity": "dev_os",
+      "early_conf": 0.71,
+      "late_conf": 0.79
+    },
+    {
+      "pair_type": "conflict_positive",
+      "early": "I live in Auckland and work remotely",
+      "late": "I moved to Sydney for an in-office role",
+      "type": "fact",
+      "entity": "personal_location",
+      "early_conf": 0.67,
+      "late_conf": 0.89
+    },
+    {
+      "pair_type": "conflict_reverse",
+      "early": "I prefer Java for its ecosystem and stability",
+      "late": "I may explore Rust for safety-critical modules, undecided",
+      "type": "preference",
+      "entity": "personal_preference",
+      "early_conf": 0.93,
+      "late_conf": 0.43
+    },
+    {
+      "pair_type": "non_conflict",
+      "early": "I use PostgreSQL as my primary database",
+      "late": "I rely on PostgreSQL for both transactional and analytical workloads",
+      "type": "preference",
+      "entity": "db_tool",
+      "early_conf": 0.72,
+      "late_conf": 0.78
+    },
+    {
+      "pair_type": "conflict_positive",
+      "early": "I prefer React for component-based development",
+      "late": "I moved all frontend work to Vue",
+      "type": "preference",
+      "entity": "personal_preference",
+      "early_conf": 0.69,
+      "late_conf": 0.8
+    },
+    {
+      "pair_type": "conflict_reverse",
+      "early": "I am applying for a PhD position at the university",
+      "late": "I might start a company instead, not fully committed yet",
+      "type": "goal",
+      "entity": "personal_goal",
+      "early_conf": 0.93,
+      "late_conf": 0.43
+    },
+    {
+      "pair_type": "non_conflict",
+      "early": "I use NGINX as a reverse proxy",
+      "late": "I use NGINX for load balancing and serving static assets",
+      "type": "preference",
+      "entity": "dev_proxy",
+      "early_conf": 0.67,
+      "late_conf": 0.74
+    },
+    {
+      "pair_type": "conflict_positive",
+      "early": "I use PostgreSQL as the primary database",
+      "late": "I migrated the entire stack to MongoDB",
+      "type": "preference",
+      "entity": "personal_preference",
+      "early_conf": 0.7,
+      "late_conf": 0.78
+    },
+    {
+      "pair_type": "conflict_reverse",
+      "early": "I live in Auckland and commute to the office",
+      "late": "I might have relocated to Sydney, still settling in",
+      "type": "fact",
+      "entity": "personal_location",
+      "early_conf": 0.93,
+      "late_conf": 0.43
+    },
+    {
+      "pair_type": "non_conflict",
+      "early": "I use Prometheus for monitoring",
+      "late": "I use Prometheus together with Grafana for dashboards",
+      "type": "preference",
+      "entity": "dev_monitor",
+      "early_conf": 0.69,
+      "late_conf": 0.77
+    }
+  ],
+  "results": [
+    {
+      "conversation_id": "conv-26",
+      "n_sessions": 19,
+      "n_original": 184,
+      "n_injected": 6,
+      "n_total": 190,
+      "status_distribution": {
+        "active": 183,
+        "historical": 2,
+        "archived": 0,
+        "forgotten": 5
+      },
+      "conflict_events": [
+        {
+          "session_idx": 13,
+          "memory_type": "goal",
+          "pair_type": "conflict_positive",
+          "action": "downgrade",
+          "early_content": "I plan to apply for a PhD in computer science",
+          "late_content": "I plan to start a company instead of pursuing the PhD",
+          "n_conflicted": 1
+        },
+        {
+          "session_idx": 13,
+          "memory_type": "preference",
+          "pair_type": "conflict_reverse",
+          "action": "ignore",
+          "early_content": "I prefer Java for all backend work",
+          "late_content": "I might consider trying Rust for some new projects, not sure",
+          "n_conflicted": 1
+        }
+      ],
+      "n_conflict_pairs": 2,
+      "n_non_conflict_pairs": 1,
+      "n_tp": 2,
+      "n_fp": 0,
+      "n_downgrade": 1,
+      "n_replace": 0,
+      "n_ignore": 1,
+      "active_contradiction_rate": 0.0,
+      "active_contradiction_pairs": 0,
+      "total_same_slot_pairs": 3789
+    },
+    {
+      "conversation_id": "conv-30",
+      "n_sessions": 19,
+      "n_original": 169,
+      "n_injected": 6,
+      "n_total": 175,
+      "status_distribution": {
+        "active": 169,
+        "historical": 2,
+        "archived": 0,
+        "forgotten": 4
+      },
+      "conflict_events": [
+        {
+          "session_idx": 13,
+          "memory_type": "fact",
+          "pair_type": "conflict_positive",
+          "action": "downgrade",
+          "early_content": "I live in Auckland and enjoy the city",
+          "late_content": "I moved to Sydney last month for a new job",
+          "n_conflicted": 1
+        },
+        {
+          "session_idx": 13,
+          "memory_type": "preference",
+          "pair_type": "conflict_reverse",
+          "action": "ignore",
+          "early_content": "I prefer React for frontend development work",
+          "late_content": "I could try Vue for smaller side projects maybe, undecided",
+          "n_conflicted": 1
+        }
+      ],
+      "n_conflict_pairs": 2,
+      "n_non_conflict_pairs": 1,
+      "n_tp": 2,
+      "n_fp": 0,
+      "n_downgrade": 1,
+      "n_replace": 0,
+      "n_ignore": 1,
+      "active_contradiction_rate": 0.0,
+      "active_contradiction_pairs": 0,
+      "total_same_slot_pairs": 4333
+    },
+    {
+      "conversation_id": "conv-41",
+      "n_sessions": 32,
+      "n_original": 324,
+      "n_injected": 6,
+      "n_total": 330,
+      "status_distribution": {
+        "active": 324,
+        "historical": 2,
+        "archived": 0,
+        "forgotten": 4
+      },
+      "conflict_events": [
+        {
+          "session_idx": 22,
+          "memory_type": "preference",
+          "pair_type": "conflict_positive",
+          "action": "downgrade",
+          "early_content": "I use Python for data analysis and scripting",
+          "late_content": "I switched to Golang for all backend services",
+          "n_conflicted": 1
+        },
+        {
+          "session_idx": 22,
+          "memory_type": "preference",
+          "pair_type": "conflict_reverse",
+          "action": "ignore",
+          "early_content": "I use PostgreSQL for all database needs",
+          "late_content": "I may try MongoDB for some flexible schema needs later",
+          "n_conflicted": 1
+        }
+      ],
+      "n_conflict_pairs": 2,
+      "n_non_conflict_pairs": 1,
+      "n_tp": 2,
+      "n_fp": 0,
+      "n_downgrade": 1,
+      "n_replace": 0,
+      "n_ignore": 1,
+      "active_contradiction_rate": 0.0,
+      "active_contradiction_pairs": 0,
+      "total_same_slot_pairs": 16148
+    },
+    {
+      "conversation_id": "conv-42",
+      "n_sessions": 29,
+      "n_original": 266,
+      "n_injected": 6,
+      "n_total": 272,
+      "status_distribution": {
+        "active": 268,
+        "historical": 2,
+        "archived": 0,
+        "forgotten": 2
+      },
+      "conflict_events": [
+        {
+          "session_idx": 20,
+          "memory_type": "goal",
+          "pair_type": "conflict_positive",
+          "action": "downgrade",
+          "early_content": "I am applying for a PhD program",
+          "late_content": "I decided to start a company instead of the PhD track",
+          "n_conflicted": 1
+        },
+        {
+          "session_idx": 20,
+          "memory_type": "preference",
+          "pair_type": "conflict_reverse",
+          "action": "ignore",
+          "early_content": "I prefer REST APIs for service communication",
+          "late_content": "I could try GraphQL for specific query-heavy endpoints perha",
+          "n_conflicted": 1
+        }
+      ],
+      "n_conflict_pairs": 2,
+      "n_non_conflict_pairs": 1,
+      "n_tp": 2,
+      "n_fp": 0,
+      "n_downgrade": 1,
+      "n_replace": 0,
+      "n_ignore": 1,
+      "active_contradiction_rate": 0.0,
+      "active_contradiction_pairs": 0,
+      "total_same_slot_pairs": 9611
+    },
+    {
+      "conversation_id": "conv-43",
+      "n_sessions": 29,
+      "n_original": 267,
+      "n_injected": 6,
+      "n_total": 273,
+      "status_distribution": {
+        "active": 267,
+        "historical": 2,
+        "archived": 0,
+        "forgotten": 4
+      },
+      "conflict_events": [
+        {
+          "session_idx": 20,
+          "memory_type": "preference",
+          "pair_type": "conflict_positive",
+          "action": "downgrade",
+          "early_content": "I prefer using Java for enterprise applications",
+          "late_content": "I now use Rust for all performance-critical components",
+          "n_conflicted": 1
+        },
+        {
+          "session_idx": 20,
+          "memory_type": "fact",
+          "pair_type": "conflict_reverse",
+          "action": "ignore",
+          "early_content": "I live in Auckland near the waterfront",
+          "late_content": "I might have relocated to Sydney, not entirely sure though",
+          "n_conflicted": 1
+        }
+      ],
+      "n_conflict_pairs": 2,
+      "n_non_conflict_pairs": 1,
+      "n_tp": 2,
+      "n_fp": 0,
+      "n_downgrade": 1,
+      "n_replace": 0,
+      "n_ignore": 1,
+      "active_contradiction_rate": 0.0,
+      "active_contradiction_pairs": 0,
+      "total_same_slot_pairs": 7921
+    },
+    {
+      "conversation_id": "conv-44",
+      "n_sessions": 28,
+      "n_original": 277,
+      "n_injected": 6,
+      "n_total": 283,
+      "status_distribution": {
+        "active": 276,
+        "historical": 2,
+        "archived": 0,
+        "forgotten": 5
+      },
+      "conflict_events": [
+        {
+          "session_idx": 19,
+          "memory_type": "preference",
+          "pair_type": "conflict_positive",
+          "action": "downgrade",
+          "early_content": "I prefer React for building user interfaces",
+          "late_content": "I switched to Vue.js for all new projects",
+          "n_conflicted": 1
+        },
+        {
+          "session_idx": 19,
+          "memory_type": "preference",
+          "pair_type": "conflict_reverse",
+          "action": "ignore",
+          "early_content": "I manage deployments with Kubernetes",
+          "late_content": "I may move some services to serverless architecture eventual",
+          "n_conflicted": 1
+        }
+      ],
+      "n_conflict_pairs": 2,
+      "n_non_conflict_pairs": 1,
+      "n_tp": 2,
+      "n_fp": 0,
+      "n_downgrade": 1,
+      "n_replace": 0,
+      "n_ignore": 1,
+      "active_contradiction_rate": 0.0,
+      "active_contradiction_pairs": 0,
+      "total_same_slot_pairs": 10827
+    },
+    {
+      "conversation_id": "conv-47",
+      "n_sessions": 31,
+      "n_original": 268,
+      "n_injected": 6,
+      "n_total": 274,
+      "status_distribution": {
+        "active": 271,
+        "historical": 2,
+        "archived": 0,
+        "forgotten": 1
+      },
+      "conflict_events": [
+        {
+          "session_idx": 21,
+          "memory_type": "goal",
+          "pair_type": "conflict_positive",
+          "action": "downgrade",
+          "early_content": "I am working toward a PhD in machine learning",
+          "late_content": "I decided to start a company focused on AI tools",
+          "n_conflicted": 1
+        },
+        {
+          "session_idx": 21,
+          "memory_type": "preference",
+          "pair_type": "conflict_reverse",
+          "action": "ignore",
+          "early_content": "I use Python for all my development work",
+          "late_content": "I could switch to Golang for some performance-critical servi",
+          "n_conflicted": 1
+        }
+      ],
+      "n_conflict_pairs": 2,
+      "n_non_conflict_pairs": 1,
+      "n_tp": 2,
+      "n_fp": 0,
+      "n_downgrade": 1,
+      "n_replace": 0,
+      "n_ignore": 1,
+      "active_contradiction_rate": 0.0,
+      "active_contradiction_pairs": 0,
+      "total_same_slot_pairs": 8418
+    },
+    {
+      "conversation_id": "conv-48",
+      "n_sessions": 30,
+      "n_original": 291,
+      "n_injected": 6,
+      "n_total": 297,
+      "status_distribution": {
+        "active": 293,
+        "historical": 2,
+        "archived": 0,
+        "forgotten": 2
+      },
+      "conflict_events": [
+        {
+          "session_idx": 21,
+          "memory_type": "fact",
+          "pair_type": "conflict_positive",
+          "action": "downgrade",
+          "early_content": "I live in Auckland and work remotely",
+          "late_content": "I moved to Sydney for an in-office role",
+          "n_conflicted": 1
+        },
+        {
+          "session_idx": 21,
+          "memory_type": "preference",
+          "pair_type": "conflict_reverse",
+          "action": "ignore",
+          "early_content": "I prefer Java for its ecosystem and stability",
+          "late_content": "I may explore Rust for safety-critical modules, undecided",
+          "n_conflicted": 1
+        }
+      ],
+      "n_conflict_pairs": 2,
+      "n_non_conflict_pairs": 1,
+      "n_tp": 2,
+      "n_fp": 0,
+      "n_downgrade": 1,
+      "n_replace": 0,
+      "n_ignore": 1,
+      "active_contradiction_rate": 0.0,
+      "active_contradiction_pairs": 0,
+      "total_same_slot_pairs": 10933
+    },
+    {
+      "conversation_id": "conv-49",
+      "n_sessions": 25,
+      "n_original": 240,
+      "n_injected": 6,
+      "n_total": 246,
+      "status_distribution": {
+        "active": 242,
+        "historical": 2,
+        "archived": 0,
+        "forgotten": 2
+      },
+      "conflict_events": [
+        {
+          "session_idx": 17,
+          "memory_type": "preference",
+          "pair_type": "conflict_positive",
+          "action": "downgrade",
+          "early_content": "I prefer React for component-based development",
+          "late_content": "I moved all frontend work to Vue",
+          "n_conflicted": 1
+        },
+        {
+          "session_idx": 17,
+          "memory_type": "goal",
+          "pair_type": "conflict_reverse",
+          "action": "ignore",
+          "early_content": "I am applying for a PhD position at the university",
+          "late_content": "I might start a company instead, not fully committed yet",
+          "n_conflicted": 1
+        }
+      ],
+      "n_conflict_pairs": 2,
+      "n_non_conflict_pairs": 1,
+      "n_tp": 2,
+      "n_fp": 0,
+      "n_downgrade": 1,
+      "n_replace": 0,
+      "n_ignore": 1,
+      "active_contradiction_rate": 0.0,
+      "active_contradiction_pairs": 0,
+      "total_same_slot_pairs": 7564
+    },
+    {
+      "conversation_id": "conv-50",
+      "n_sessions": 30,
+      "n_original": 255,
+      "n_injected": 6,
+      "n_total": 261,
+      "status_distribution": {
+        "active": 259,
+        "historical": 2,
+        "archived": 0,
+        "forgotten": 0
+      },
+      "conflict_events": [
+        {
+          "session_idx": 21,
+          "memory_type": "preference",
+          "pair_type": "conflict_positive",
+          "action": "downgrade",
+          "early_content": "I use PostgreSQL as the primary database",
+          "late_content": "I migrated the entire stack to MongoDB",
+          "n_conflicted": 1
+        },
+        {
+          "session_idx": 21,
+          "memory_type": "fact",
+          "pair_type": "conflict_reverse",
+          "action": "ignore",
+          "early_content": "I live in Auckland and commute to the office",
+          "late_content": "I might have relocated to Sydney, still settling in",
+          "n_conflicted": 1
+        }
+      ],
+      "n_conflict_pairs": 2,
+      "n_non_conflict_pairs": 1,
+      "n_tp": 2,
+      "n_fp": 0,
+      "n_downgrade": 1,
+      "n_replace": 0,
+      "n_ignore": 1,
+      "active_contradiction_rate": 0.0,
+      "active_contradiction_pairs": 0,
+      "total_same_slot_pairs": 7406
+    }
+  ]
+}

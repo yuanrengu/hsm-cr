@@ -1,0 +1,125 @@
+name: "Career Journey Evolution (80 rounds)"
+category: "long_horizon"
+description: "Professional career progression from junior to executive"
+
+sessions:
+  - "I just graduated and joined a startup as a junior developer."
+  - "I'm learning the codebase and company processes."
+  - "I shipped my first feature to production."
+  - "I'm working on backend APIs with Python."
+  - "I'm learning about database optimization."
+  - "I improved query performance by 3x."
+  - "I got promoted to mid-level engineer after 1 year."
+  - "I'm now mentoring junior developers."
+  - "I'm leading a small project team of 3 people."
+  - "I'm learning about system design and architecture."
+  - "I designed a new microservices architecture."
+  - "I'm now interested in distributed systems."
+  - "I'm reading papers on consensus algorithms."
+  - "I implemented a distributed cache layer."
+  - "I got promoted to senior engineer after 2 years."
+  - "I'm now leading larger projects with 5-7 people."
+  - "I'm involved in technical roadmap planning."
+  - "I'm interviewing and hiring new engineers."
+  - "I hired 3 engineers for my team."
+  - "I'm now considering management track vs IC track."
+  - "I decided to try the management path."
+  - "I became an engineering manager with 6 direct reports."
+  - "I'm learning about people management and 1-on-1s."
+  - "I'm handling performance reviews and career development."
+  - "I'm dealing with team conflicts and morale issues."
+  - "I successfully resolved a major team conflict."
+  - "My team's productivity improved by 40%."
+  - "I'm now managing 2 teams with 12 people total."
+  - "I'm learning about organizational design."
+  - "I restructured teams for better ownership."
+  - "I got promoted to senior engineering manager."
+  - "I'm now managing managers, not just ICs."
+  - "I'm involved in company-wide technical strategy."
+  - "I'm working with product and design leadership."
+  - "I'm learning about cross-functional collaboration."
+  - "I led a major platform migration project."
+  - "Migration completed successfully with zero downtime."
+  - "I'm now being considered for director role."
+  - "I got promoted to Director of Engineering."
+  - "I'm now responsible for 40+ engineers across 5 teams."
+  - "I'm setting technical vision for the entire org."
+  - "I'm involved in executive leadership meetings."
+  - "I'm learning about business strategy and P&L."
+  - "I'm managing a $5M annual engineering budget."
+  - "I'm now focusing on scaling the organization."
+  - "I'm hiring senior leaders to build out the org."
+  - "I hired 3 engineering managers to scale teams."
+  - "Org grew to 60 engineers across 8 teams."
+  - "I'm now dealing with organizational challenges."
+  - "Communication and alignment issues across teams."
+  - "I implemented weekly all-hands and better processes."
+  - "Team satisfaction scores improved significantly."
+  - "I'm now being considered for VP role."
+  - "I got promoted to VP of Engineering."
+  - "I'm now part of the executive team."
+  - "I'm responsible for entire engineering organization."
+  - "I'm working directly with CEO and board."
+  - "I'm learning about board presentations and governance."
+  - "I presented technical roadmap to the board."
+  - "I'm now focusing on company-wide transformation."
+  - "Leading digital transformation initiative."
+  - "Modernizing legacy systems and processes."
+  - "I'm now hiring a CTO to focus on technology."
+  - "I want to focus more on people and organization."
+  - "I hired an experienced CTO from Google."
+  - "I'm now focusing on culture and talent development."
+  - "I implemented engineering career ladder framework."
+  - "I launched internal tech talks and learning programs."
+  - "Employee retention improved from 80% to 95%."
+  - "I'm now considering next career move."
+  - "Received offer to be CTO at a Series B startup."
+  - "Evaluating whether to stay or take new challenge."
+  - "I decided to join the Series B startup as CTO."
+  - "I'm now building engineering org from scratch."
+  - "Hired first 10 engineers for the new company."
+  - "I'm setting technical architecture and standards."
+  - "I'm learning about early-stage startup challenges."
+  - "Balancing speed vs quality in fast-paced environment."
+  - "I'm now focused on product-market fit."
+  - "Working closely with CEO on product strategy."
+  - "I'm building a strong engineering culture from day one."
+  - "Company reached product-market fit and growing fast."
+
+ground_truth:
+  - memory_index: 3
+    expected_status: "historical"
+    triggered_by_session: 20
+    reason: "Shifted from IC work to management focus"
+
+  - memory_index: 20
+    expected_status: "historical"
+    triggered_by_session: 38
+    reason: "Management path confirmed, no longer considering IC track"
+
+  - memory_index: 38
+    expected_status: "historical"
+    triggered_by_session: 52
+    reason: "Director role superseded by VP promotion"
+
+  - memory_index: 52
+    expected_status: "historical"
+    triggered_by_session: 70
+    reason: "VP role at old company superseded by CTO at new company"
+
+expected_conflicts:
+  - session: 20
+    conflicting_memories: [3]
+    resolution: "downgrade"
+
+  - session: 38
+    conflicting_memories: [20]
+    resolution: "downgrade"
+
+  - session: 52
+    conflicting_memories: [38]
+    resolution: "downgrade"
+
+  - session: 70
+    conflicting_memories: [52]
+    resolution: "downgrade"

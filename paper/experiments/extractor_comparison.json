@@ -1,0 +1,16 @@
+{
+  "scenarios": 20,
+  "total_gt": 61,
+  "results": {
+    "rule": {
+      "covered": 45,
+      "total": 61,
+      "rate": 0.738
+    },
+    "llm": {
+      "covered": 61,
+      "total": 61,
+      "rate": 1.0
+    }
+  }
+}

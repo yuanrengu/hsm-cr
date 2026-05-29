@@ -1,0 +1,31 @@
+name: "SMB to Enterprise Goal Evolution"
+category: "goal_evolution"
+description: "User shifts target market from SMB to enterprise"
+
+sessions:
+  - "I'm building a product for small businesses."
+  - "SMBs need affordable and simple solutions."
+  - "My pricing is optimized for companies under 50 employees."
+  - "Now I'm targeting enterprise customers instead."
+  - "Enterprise clients need advanced security and compliance features."
+
+ground_truth:
+  - memory_index: 0
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "Goal contradiction: SMB → enterprise"
+
+  - memory_index: 1
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "SMB-specific needs don't apply to enterprise"
+
+  - memory_index: 2
+    expected_status: "historical"
+    triggered_by_session: 3
+    reason: "SMB pricing strategy contradicts enterprise approach"
+
+expected_conflicts:
+  - session: 3
+    conflicting_memories: [0, 1, 2]
+    resolution: "downgrade"
